@@ -1,228 +1,172 @@
+<!-- saved from url=(0014)about:internet -->
 <!DOCTYPE html>
-<html lang="ta">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>30 நாள் கர்ப்பகால உணவு அட்டவணை</title>
 <link rel="manifest" id="dynamicManifest">
-<meta name="theme-color" content="#1b6b4c">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="கர்ப்பகால உணவு">
 <link rel="apple-touch-icon" id="appleIcon">
+<link id="dynamic-manifest" rel="manifest">
+<link id="dynamic-icon" rel="icon" type="image/png">
+<link id="dynamic-apple-icon" rel="apple-touch-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{
+html,body{margin:0;padding:0;min-height:100%;}
+#dev-single-merge-app{display:flex;min-height:100vh;align-items:stretch;}
+#dsm-toggle{position:fixed;top:10px;left:10px;z-index:1300;background:#0f172a;color:#fff;border:1px solid #334155;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);font-family:system-ui,-apple-system,sans-serif;}
+#dsm-toggle:hover{background:#1e293b;}
+#dev-single-merge-app.dsm-nav-hidden #dev-single-merge-nav{display:none !important;}
+#dev-single-merge-nav{position:sticky;top:0;height:100vh;width:240px;flex:0 0 240px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;padding:50px 12px 14px;background:#0f172a;color:#fff;border-right:1px solid #334155;font-family:system-ui,-apple-system,sans-serif;z-index:1050;}
+#dev-single-merge-nav .dsm-brand{font-size:15px;font-weight:800;padding:4px 6px 10px;border-bottom:1px solid #334155;margin-bottom:6px;}
+#dev-single-merge-nav .dsm-brand small{display:block;font-size:11px;font-weight:400;color:#94a3b8;margin-top:2px;}
+#dev-single-merge-nav .dsm-tab{display:block;width:100%;text-align:left;border:1px solid #334155;background:#1e293b;color:#cbd5e1;border-radius:10px;padding:10px 12px;font-size:13px;font-weight:700;cursor:pointer;transition:all .15s;}
+#dev-single-merge-nav .dsm-tab:hover{background:#334155;color:#fff;}
+#dev-single-merge-nav .dsm-tab.active{background:#2563eb;border-color:#60a5fa;color:#fff;box-shadow:0 4px 14px #2563eb55;}
+#dev-single-merge-main{flex:1;min-width:0;}
+@media(max-width:760px){#dev-single-merge-app{flex-direction:column;}#dev-single-merge-nav{position:sticky;top:0;height:auto;width:auto;flex:none;flex-direction:row;overflow-x:auto;padding:50px 10px 8px;border-right:0;border-bottom:1px solid #334155;}#dev-single-merge-nav .dsm-brand{display:none;}#dev-single-merge-nav .dsm-tab{flex:0 0 auto;width:auto;white-space:nowrap;padding:8px 12px;}}
+[data-single-merge-doc="1"]{
 --bg:#f6f8f6;--card:#ffffff;--text:#1d2e26;
 --muted:#5e7067;--green:#1b6b4c;--green-light:#2a8c66;
 --soft:#e9f5ef;--soft-border:#cde7da;--line:#e3ebe6;
 --orange:#fff8eb;--orange-border:#f3deb8;--blue-soft:#eef6fb;--blue-border:#cde3f2
-}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{
+}[data-single-merge-doc="1"] *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[data-single-merge-doc="1"]{
 margin:0;background:var(--bg);color:var(--text);
 font-family:"Noto Sans Tamil",system-ui,-apple-system,sans-serif;line-height:1.65
-}
-.top-reminder-banner{
+}[data-single-merge-doc="1"] .top-reminder-banner{
 background:linear-gradient(135deg,#13543b 0%,#1b6b4c 60%,#288561 100%);
 color:white;padding:20px 18px 22px;
 border-bottom-left-radius:22px;border-bottom-right-radius:22px;
 box-shadow:0 6px 20px rgba(19,84,59,0.16)
-}
-.top-reminder-inner{max-width:760px;margin:auto}
-.top-reminder-meta{
+}[data-single-merge-doc="1"] .top-reminder-inner{max-width:760px;margin:auto}[data-single-merge-doc="1"] .top-reminder-meta{
 display:flex;justify-content:space-between;align-items:center;
 gap:8px;flex-wrap:wrap;margin-bottom:8px
-}
-.top-reminder-badge{
+}[data-single-merge-doc="1"] .top-reminder-badge{
 display:inline-block;background:rgba(255,255,255,0.18);
 padding:4px 11px;border-radius:20px;font-size:11.5px;font-weight:700
-}
-.top-reminder-sub{
+}[data-single-merge-doc="1"] .top-reminder-sub{
 font-size:12px;opacity:.9;font-weight:600
-}
-.top-reminder-banner h2{
+}[data-single-merge-doc="1"] .top-reminder-banner h2{
 margin:0 0 6px;font-size:17px;font-weight:700;color:#ffffff
-}
-.top-reminder-banner p{
+}[data-single-merge-doc="1"] .top-reminder-banner p{
 margin:0;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,0.96)
-}
-.container{max-width:760px;margin:auto;padding:16px}
-.notice{
+}[data-single-merge-doc="1"] .container{max-width:760px;margin:auto;padding:16px}[data-single-merge-doc="1"] .notice{
 background:var(--orange);border:1px solid var(--orange-border);
 padding:13px 15px;border-radius:14px;font-size:13px;margin-bottom:16px;
 color:#5c4314;display:flex;gap:10px;align-items:flex-start
-}
-.notice-icon{font-size:18px;line-height:1.4}
-.tabs{
+}[data-single-merge-doc="1"] .notice-icon{font-size:18px;line-height:1.4}[data-single-merge-doc="1"] .tabs{
 display:flex;gap:8px;margin-bottom:16px;
 background:#e8efe9;padding:5px;border-radius:14px
-}
-.tabs button{
+}[data-single-merge-doc="1"] .tabs button{
 flex:1;padding:11px 12px;font-weight:700;border-radius:10px;
 font-size:14px;transition:all 0.2s ease
-}
-.tabs button.active{
+}[data-single-merge-doc="1"] .tabs button.active{
 background:var(--card);color:var(--green);
 box-shadow:0 2px 8px rgba(0,0,0,0.06)
-}
-.tabs button.inactive{
+}[data-single-merge-doc="1"] .tabs button.inactive{
 background:transparent;color:var(--muted);border:none
-}
-.selector{
+}[data-single-merge-doc="1"] .selector{
 background:var(--card);padding:16px;border-radius:16px;
 box-shadow:0 4px 16px rgba(20,50,35,0.05);
 border:1px solid var(--line);margin-bottom:18px
-}
-.selector label{font-weight:700;display:block;margin-bottom:8px;font-size:14px;color:var(--text)}
-select{
+}[data-single-merge-doc="1"] .selector label{font-weight:700;display:block;margin-bottom:8px;font-size:14px;color:var(--text)}[data-single-merge-doc="1"] select{
 width:100%;padding:12px 14px;border:1.5px solid var(--line);
 border-radius:11px;font-size:15px;background:#fbfdfb;color:var(--text);
 font-weight:600;outline:none
-}
-select:focus{border-color:var(--green)}
-.diet-mode-bar{
+}[data-single-merge-doc="1"] select:focus{border-color:var(--green)}[data-single-merge-doc="1"] .diet-mode-bar{
 display:flex;gap:7px;margin-bottom:14px
-}
-.diet-mode-bar button{
+}[data-single-merge-doc="1"] .diet-mode-bar button{
 flex:1;padding:9px 8px;font-size:12.5px;font-weight:600;border-radius:10px
-}
-.auto-day-info{
+}[data-single-merge-doc="1"] .auto-day-info{
 display:flex;justify-content:space-between;align-items:center;
 gap:8px;flex-wrap:wrap;margin-top:10px;padding-top:10px;
 border-top:1px dashed var(--line);font-size:12px;color:var(--muted)
-}
-.auto-day-info button{
+}[data-single-merge-doc="1"] .auto-day-info button{
 padding:5px 10px;font-size:11.5px;border-radius:8px
-}
-.prep-card{
+}[data-single-merge-doc="1"] .prep-card{
 background:var(--blue-soft);border:1px solid var(--blue-border);
 border-radius:14px;padding:13px 15px;margin-bottom:14px;font-size:13px;color:#1d425c
-}
-.prep-card h3{margin:0 0 4px;font-size:14px;color:#14364d}
-.prep-card p{margin:0;line-height:1.55}
-.day-title{
+}[data-single-merge-doc="1"] .prep-card h3{margin:0 0 4px;font-size:14px;color:#14364d}[data-single-merge-doc="1"] .prep-card p{margin:0;line-height:1.55}[data-single-merge-doc="1"] .day-title{
 display:flex;justify-content:space-between;align-items:center;
 margin:18px 2px 14px;flex-wrap:wrap;gap:8px
-}
-.day-title h2{font-size:20px;margin:0;color:var(--text)}
-.tag{
+}[data-single-merge-doc="1"] .day-title h2{font-size:20px;margin:0;color:var(--text)}[data-single-merge-doc="1"] .tag{
 background:var(--soft);color:var(--green);border:1px solid var(--soft-border);
 border-radius:20px;padding:5px 12px;font-size:12px;font-weight:600
-}
-.meal{
+}[data-single-merge-doc="1"] .meal{
 display:flex;gap:12px;background:var(--card);
 border:1px solid var(--line);border-radius:16px;
 padding:14px;margin-bottom:11px;
 box-shadow:0 2px 10px rgba(20,50,35,0.03);
 transition:border-color 0.2s ease,background 0.2s ease
-}
-.meal.done{
+}[data-single-merge-doc="1"] .meal.done{
 background:#f2faf5;border-color:#b8dec9
-}
-.meal-icon-box{
+}[data-single-merge-doc="1"] .meal-icon-box{
 width:42px;height:42px;border-radius:12px;background:var(--soft);
 display:flex;align-items:center;justify-content:center;
 font-size:21px;flex-shrink:0
-}
-.meal-body{flex:1;min-width:0}
-.meal-top{
+}[data-single-merge-doc="1"] .meal-body{flex:1;min-width:0}[data-single-merge-doc="1"] .meal-top{
 display:flex;justify-content:space-between;align-items:center;
 gap:8px;margin-bottom:4px;flex-wrap:wrap
-}
-.meal-right-meta{display:flex;align-items:center;gap:8px}
-.time-badge{
+}[data-single-merge-doc="1"] .meal-right-meta{display:flex;align-items:center;gap:8px}[data-single-merge-doc="1"] .time-badge{
 background:#f0f5f2;color:var(--green);
 font-weight:700;font-size:11.5px;padding:2px 8px;border-radius:6px
-}
-.done-check{
+}[data-single-merge-doc="1"] .done-check{
 width:18px;height:18px;accent-color:var(--green);cursor:pointer;margin:0
-}
-.meal h3{font-size:15px;margin:0;color:var(--text)}
-.meal.done h3{text-decoration:line-through;color:var(--muted)}
-.meal p{font-size:13.5px;color:var(--muted);margin:4px 0 0;line-height:1.55}
-.meal-btn-row{
+}[data-single-merge-doc="1"] .meal h3{font-size:15px;margin:0;color:var(--text)}[data-single-merge-doc="1"] .meal.done h3{text-decoration:line-through;color:var(--muted)}[data-single-merge-doc="1"] .meal p{font-size:13.5px;color:var(--muted);margin:4px 0 0;line-height:1.55}[data-single-merge-doc="1"] .meal-btn-row{
 display:flex;gap:8px;flex-wrap:wrap;margin-top:9px
-}
-.recipe-btn{
+}[data-single-merge-doc="1"] .recipe-btn{
 display:inline-flex;align-items:center;gap:5px;
 padding:6px 12px;font-size:12px;font-weight:600;
 background:var(--soft);color:var(--green);
 border:1px solid var(--soft-border);border-radius:8px
-}
-.recipe-btn:active{transform:scale(0.98)}
-.walk{
+}[data-single-merge-doc="1"] .recipe-btn:active{transform:scale(0.98)}[data-single-merge-doc="1"] .walk{
 background:linear-gradient(to right,#e9f5ef,#f2f9f5);
 border:1px solid var(--soft-border);
 border-radius:15px;padding:14px 16px;margin:14px 0;
 display:flex;gap:12px;align-items:flex-start
-}
-.walk-icon{font-size:22px;line-height:1.3}
-.walk h3{margin:0 0 3px;color:var(--green);font-size:15px}
-.walk p{margin:0;font-size:13px;color:#344b40}
-.tip{
+}[data-single-merge-doc="1"] .walk-icon{font-size:22px;line-height:1.3}[data-single-merge-doc="1"] .walk h3{margin:0 0 3px;color:var(--green);font-size:15px}[data-single-merge-doc="1"] .walk p{margin:0;font-size:13px;color:#344b40}[data-single-merge-doc="1"] .tip{
 background:var(--card);border:1px solid var(--line);
 border-radius:15px;padding:15px;margin-top:14px;font-size:13.5px;
 box-shadow:0 2px 8px rgba(0,0,0,0.02)
-}
-.tip h3{margin:0 0 8px;font-size:15px;color:var(--green)}
-.tip-grid{
+}[data-single-merge-doc="1"] .tip h3{margin:0 0 8px;font-size:15px;color:var(--green)}[data-single-merge-doc="1"] .tip-grid{
 display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px
 }
-@media(min-width:640px){
-.tip-grid{grid-template-columns:1fr 1fr}
-}
-.tip-grid .tip{margin-top:0}
-button{
+@media(min-width:640px){[data-single-merge-doc="1"] .tip-grid{grid-template-columns:1fr 1fr}
+}[data-single-merge-doc="1"] .tip-grid .tip{margin-top:0}[data-single-merge-doc="1"] button{
 border:0;background:var(--green);color:white;
 padding:10px 15px;border-radius:10px;font-size:14px;cursor:pointer;font-weight:600
-}
-button.secondary{
+}[data-single-merge-doc="1"] button.secondary{
 background:var(--soft);color:var(--green);border:1px solid var(--soft-border)
-}
-.actions{display:flex;gap:8px;margin-top:12px}
-.actions button{flex:1}
-.grocery-controls{
+}[data-single-merge-doc="1"] .actions{display:flex;gap:8px;margin-top:12px}[data-single-merge-doc="1"] .actions button{flex:1}[data-single-merge-doc="1"] .grocery-controls{
 display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap
-}
-.grocery-controls button{flex:1;font-size:13px;padding:10px}
-.grocery-group{
+}[data-single-merge-doc="1"] .grocery-controls button{flex:1;font-size:13px;padding:10px}[data-single-merge-doc="1"] .grocery-group{
 background:var(--card);border:1px solid var(--line);
 border-radius:15px;padding:14px;margin-bottom:11px;
 box-shadow:0 2px 8px rgba(0,0,0,0.02)
-}
-.grocery-group h3{
+}[data-single-merge-doc="1"] .grocery-group h3{
 margin:0 0 10px;font-size:15px;color:var(--green);
 border-bottom:1px solid var(--line);padding-bottom:7px
-}
-.grocery-item{
+}[data-single-merge-doc="1"] .grocery-item{
 display:flex;align-items:center;gap:10px;
 padding:8px 2px;border-bottom:1px dashed #ebf1ed;cursor:pointer;font-size:14px
-}
-.grocery-item:last-child{border-bottom:none}
-.grocery-item input[type="checkbox"]{
+}[data-single-merge-doc="1"] .grocery-item:last-child{border-bottom:none}[data-single-merge-doc="1"] .grocery-item input[type="checkbox"]{
 width:18px;height:18px;accent-color:var(--green);cursor:pointer
-}
-.grocery-item.checked span{
+}[data-single-merge-doc="1"] .grocery-item.checked span{
 text-decoration:line-through;color:var(--muted)
-}
-.copy-msg{
+}[data-single-merge-doc="1"] .copy-msg{
 font-size:12.5px;color:var(--green);text-align:center;
 margin-top:6px;min-height:18px;font-weight:700
-}
-.meta-pill.symptom{
+}[data-single-merge-doc="1"] .meta-pill.symptom{
 background:var(--orange);color:#755214;border:1px solid var(--orange-border);
 padding:3px 8px;border-radius:6px;font-weight:600;font-size:11.5px
-}
-
-/* Modal */
+}[data-single-merge-doc="1"] /* Modal */
 .modal-backdrop{
 position:fixed;inset:0;background:rgba(15,35,26,0.55);
 backdrop-filter:blur(3px);display:none;align-items:flex-end;
 justify-content:center;z-index:1000;padding:0
-}
-.modal-backdrop.open{display:flex}
-.modal-sheet{
+}[data-single-merge-doc="1"] .modal-backdrop.open{display:flex}[data-single-merge-doc="1"] .modal-sheet{
 background:var(--card);width:100%;max-width:640px;
 max-height:88vh;overflow-y:auto;
 border-top-left-radius:22px;border-top-right-radius:22px;
@@ -232,58 +176,191 @@ animation:slideUp 0.22s ease-out
 @keyframes slideUp{
 from{transform:translateY(30px);opacity:0}
 to{transform:translateY(0);opacity:1}
-}
-.modal-header{
+}[data-single-merge-doc="1"] .modal-header{
 display:flex;justify-content:space-between;align-items:flex-start;
 gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px
-}
-.modal-header h3{margin:0;font-size:17.5px;color:var(--green)}
-.modal-close{
+}[data-single-merge-doc="1"] .modal-header h3{margin:0;font-size:17.5px;color:var(--green)}[data-single-merge-doc="1"] .modal-close{
 background:#f0f4f2;color:var(--text);border:none;
 width:32px;height:32px;border-radius:50%;font-size:18px;
 display:flex;align-items:center;justify-content:center;padding:0;flex-shrink:0
-}
-.recipe-specs{
+}[data-single-merge-doc="1"] .recipe-specs{
 display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px
-}
-.spec-box{
+}[data-single-merge-doc="1"] .spec-box{
 background:#f6faf7;border:1px solid var(--line);border-radius:10px;
 padding:8px;text-align:center
-}
-.spec-box span{display:block;font-size:11px;color:var(--muted)}
-.spec-box b{display:block;font-size:12.5px;color:var(--text);margin-top:2px}
-.recipe-block{margin-bottom:14px}
-.recipe-block h4{
+}[data-single-merge-doc="1"] .spec-box span{display:block;font-size:11px;color:var(--muted)}[data-single-merge-doc="1"] .spec-box b{display:block;font-size:12.5px;color:var(--text);margin-top:2px}[data-single-merge-doc="1"] .recipe-block{margin-bottom:14px}[data-single-merge-doc="1"] .recipe-block h4{
 margin:0 0 6px;font-size:14px;color:var(--text);
 display:flex;align-items:center;gap:6px
-}
-.recipe-block ul, .recipe-block ol{
+}[data-single-merge-doc="1"] .recipe-block ul, [data-single-merge-doc="1"] .recipe-block ol{
 margin:0;padding-left:20px;font-size:13.5px;color:#33463d
-}
-.recipe-block li{margin-bottom:6px}
-.sub-box{
+}[data-single-merge-doc="1"] .recipe-block li{margin-bottom:6px}[data-single-merge-doc="1"] .sub-box{
 background:#fffaf0;border:1px solid #f2dfb6;border-radius:11px;
 padding:11px 13px;font-size:13px;color:#634712;margin-bottom:12px;line-height:1.55
-}
-.recipe-safety{
+}[data-single-merge-doc="1"] .recipe-safety{
 background:var(--soft);border:1px solid var(--soft-border);
 border-radius:11px;padding:11px 13px;font-size:12.5px;color:#1b4d38
+}[data-single-merge-doc="1"] footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 16px}
+@media(min-width:640px){[data-single-merge-doc="1"] .modal-backdrop{align-items:center;padding:16px}[data-single-merge-doc="1"] .modal-sheet{border-radius:20px}
 }
-footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 16px}
-@media(min-width:640px){
-.modal-backdrop{align-items:center;padding:16px}
-.modal-sheet{border-radius:20px}
+@media print{[data-single-merge-doc="1"] .top-reminder-banner{background:#176b49!important;color:white!important;border-radius:0}[data-single-merge-doc="1"] .selector, [data-single-merge-doc="1"] .actions, [data-single-merge-doc="1"] .tabs, [data-single-merge-doc="1"] .grocery-controls, [data-single-merge-doc="1"] .diet-mode-bar, [data-single-merge-doc="1"] .recipe-btn, [data-single-merge-doc="1"] .modal-backdrop, [data-single-merge-doc="1"] .done-check, [data-single-merge-doc="1"] .auto-day-info button{display:none!important}[data-single-merge-doc="1"]{background:white}[data-single-merge-doc="1"] .container{max-width:100%}[data-single-merge-doc="1"] .meal, [data-single-merge-doc="1"] .walk, [data-single-merge-doc="1"] .tip, [data-single-merge-doc="1"] .grocery-group{break-inside:avoid;box-shadow:none}
 }
-@media print{
-.top-reminder-banner{background:#176b49!important;color:white!important;border-radius:0}
-.selector,.actions,.tabs,.grocery-controls,.diet-mode-bar,.recipe-btn,.modal-backdrop,.done-check,.auto-day-info button{display:none!important}
-body{background:white}
-.container{max-width:100%}
-.meal,.walk,.tip,.grocery-group{break-inside:avoid;box-shadow:none}
-}
+
+[data-single-merge-doc="2"] *{
+      font-family: 'Noto Sans Tamil', sans-serif;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }[data-single-merge-doc="2"], [data-single-merge-doc="2"]{
+      height: 100dvh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }[data-single-merge-doc="2"] ::-webkit-scrollbar{
+      width: 5px;
+      height: 5px;
+    }[data-single-merge-doc="2"] ::-webkit-scrollbar-track{
+      background: transparent;
+    }[data-single-merge-doc="2"] ::-webkit-scrollbar-thumb{
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }[data-single-merge-doc="2"] .app-shell{
+      display: flex;
+      flex-direction: column;
+      height: 100dvh;
+      width: 100vw;
+      overflow: hidden;
+    }[data-single-merge-doc="2"] .app-body{
+      display: flex;
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      overflow: hidden;
+    }[data-single-merge-doc="2"] /* Sidebar */
+    .sidebar{
+      width: 340px;
+      max-width: 88vw;
+      background: #ffffff;
+      border-right: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      z-index: 40;
+      transition: transform 0.25s ease, margin-left 0.25s ease;
+    }
+
+    @media (min-width: 768px) {[data-single-merge-doc="2"] .sidebar.collapsed{
+        margin-left: -340px;
+      }
+    }
+
+    @media (max-width: 767px) {[data-single-merge-doc="2"] .sidebar{
+        position: fixed;
+        top: 52px;
+        left: 0;
+        bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+        height: auto;
+        transform: translateX(-100%);
+        box-shadow: 4px 0 24px rgba(15, 23, 42, 0.14);
+      }[data-single-merge-doc="2"] .sidebar.mobile-open{
+        transform: translateX(0);
+      }
+    }[data-single-merge-doc="2"] .sidebar-backdrop{
+      display: none;
+      position: fixed;
+      inset: 52px 0 calc(60px + env(safe-area-inset-bottom, 0px)) 0;
+      background: rgba(15, 23, 42, 0.45);
+      z-index: 35;
+    }[data-single-merge-doc="2"] .sidebar-backdrop.active{
+      display: block;
+    }
+    @media (min-width: 768px) {[data-single-merge-doc="2"] .sidebar-backdrop{
+        display: none !important;
+      }
+    }[data-single-merge-doc="2"] /* Main Content */
+    .main-content{
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom, 8px));
+    }
+    @media (min-width: 768px) {[data-single-merge-doc="2"] .main-content{
+        padding: 16px;
+        padding-bottom: 24px;
+      }
+    }[data-single-merge-doc="2"] /* Mobile Bottom Navigation */
+    .mobile-bottom-nav{
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: calc(60px + env(safe-area-inset-bottom, 0px));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      z-index: 45;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.04);
+    }
+    @media (min-width: 768px) {[data-single-merge-doc="2"] .mobile-bottom-nav{
+        display: none;
+      }
+    }[data-single-merge-doc="2"] .ing-chip{
+      transition: all 0.15s ease;
+      user-select: none;
+    }[data-single-merge-doc="2"] .ing-chip.active{
+      background-color: #047857;
+      color: #ffffff;
+      border-color: #047857;
+      font-weight: 600;
+    }[data-single-merge-doc="2"] .ing-chip:not(.active){
+      background-color: #f8fafc;
+      color: #334155;
+      border-color: #e2e8f0;
+    }[data-single-merge-doc="2"] .ing-chip:not(.active):hover{
+      background-color: #f1f5f9;
+    }
+  
+#dsm-toggle{width:46px !important;height:46px !important;padding:0 !important;display:flex !important;align-items:center;justify-content:center;gap:0;border-radius:12px !important;}
+#dsm-toggle .dsm-lines{display:flex;flex-direction:column;gap:5px;width:20px;}
+#dsm-toggle .dsm-lines i{display:block;height:2.5px;width:100%;background:#fff;border-radius:3px;}
+#dev-single-merge-nav .dsm-brand{display:none !important;}
+#dsm-search{width:100%;padding:9px 11px;border:1px solid #334155;background:#1e293b;color:#fff;border-radius:10px;font-size:12px;outline:none;margin-bottom:2px;}
+#dsm-search::placeholder{color:#94a3b8;}
+#dsm-recent{font-size:11px;color:#94a3b8;padding:2px 4px;}
+#dsm-recent button{margin:3px 3px 0 0;background:#1e293b;color:#cbd5e1;border:1px solid #334155;border-radius:999px;padding:4px 9px;font-size:11px;cursor:pointer;}
+.dsm-tab-row{display:flex;gap:6px;align-items:center;}
+.dsm-tab-row .dsm-tab{flex:1;}
+.dsm-fav{flex:0 0 32px;height:36px;border:1px solid #334155;background:#1e293b;color:#fbbf24;border-radius:10px;font-size:14px;cursor:pointer;line-height:1;}
+.dsm-fav.active{background:#f59e0b;color:#fff;border-color:#f59e0b;}
+#dsm-home{padding:18px;max-width:980px;margin:0 auto;font-family:system-ui,sans-serif;}
+#dsm-home h1{font-size:22px;margin:0 0 6px;}
+#dsm-home p{color:#64748b;font-size:13px;margin:0 0 16px;}
+.dsm-home-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;}
+.dsm-home-card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px;text-align:left;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.dsm-home-card:hover{border-color:#2563eb;transform:translateY(-1px);}
+.dsm-home-card b{display:block;font-size:14px;margin-bottom:4px;color:#0f172a;}
+.dsm-home-card span{font-size:11px;color:#64748b;}
+#dsm-empty{padding:40px 18px;text-align:center;font-family:system-ui,sans-serif;color:#64748b;}
+#dsm-actions{position:fixed;top:10px;right:10px;z-index:1300;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;}
+#dsm-actions button{background:#fff;color:#0f172a;border:1px solid #e2e8f0;border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);}
+#dsm-actions button:hover{background:#0f172a;color:#fff;}
+#dev-single-merge-nav{position:fixed !important;top:66px !important;left:10px !important;height:auto !important;max-height:calc(100vh - 80px) !important;width:260px !important;flex:none !important;border:1px solid #334155 !important;border-radius:16px !important;box-shadow:0 20px 50px rgba(0,0,0,.35) !important;padding:14px 12px !important;}
+#dev-single-merge-app.dsm-nav-hidden #dev-single-merge-nav{transform:translateX(-120%);opacity:0;pointer-events:none;display:flex !important;}
+#dev-single-merge-nav{transition:transform .2s,opacity .2s;}
+[data-single-merge-doc]{display:none !important;min-height:100vh;}
+[data-single-merge-doc].dsm-active{display:block !important;}
 </style>
 </head>
 <body>
+<button type="button" id="dsm-toggle" aria-expanded="true" aria-label="Menu" aria-controls="dev-single-merge-nav"><span class="dsm-lines"><i></i><i></i><i></i></span></button>
+
+<div id="dev-single-merge-app">
+<nav id="dev-single-merge-nav" aria-label="Merged Modules"><div class="dsm-brand"><small>ஒரு tool-அ தேர்ந்தெடு</small></div><button type="button" class="dsm-tab" data-dsm-target="1">30 நாள் கர்ப்பகால உணவு அட்டவணை</button><button type="button" class="dsm-tab active" data-dsm-target="2">தினசரி சமையல் திட்டம் - Daily Tamil Meal Planner</button></nav>
+<main id="dev-single-merge-main">
+<div id="dsm-home" style="display:none"><h1>Ellam tools-um inga</h1><p>Oru card-a click panna antha tool open aagum.</p><div class="dsm-home-grid"><button type="button" class="dsm-home-card" data-dsm-home-target="1"><b>30 நாள் கர்ப்பகால உணவு அட்டவணை</b><span>Thirakka click pannunga</span></button><button type="button" class="dsm-home-card" data-dsm-home-target="2"><b>தினசரி சமையல் திட்டம் - Daily Tamil Meal Planner</b><span>Thirakka click pannunga</span></button></div></div><div id="dsm-empty" style="display:none"><h2>Oru tool-a thernthedu</h2><p>Pakathula irukura 3 koodu button-a click panni list-a paakalam.</p></div><section data-single-merge-doc="1" class="">
 
 <section class="top-reminder-banner" id="topReminderBanner">
 <div class="top-reminder-inner">
@@ -307,25 +384,25 @@ body{background:white}
 </div>
 
 <div class="tabs">
-<button id="tabDiet" class="active" onclick="switchTab('diet')">🍽️ அட்டவணை</button>
-<button id="tabGrocery" class="inactive" onclick="switchTab('grocery')">🛒 மளிகை</button>
+<button id="tabDiet" class="active" onclick="__dsm_1_switchTab('diet')">🍽️ அட்டவணை</button>
+<button id="tabGrocery" class="inactive" onclick="__dsm_1_switchTab('grocery')">🛒 மளிகை</button>
 </div>
 
 <div class="selector" id="daySelectorBox">
 <div class="diet-mode-bar">
-<button id="btnPrefAll" onclick="setPrefMode('all')">எல்லாம்</button>
-<button id="btnPrefVeg" class="secondary" onclick="setPrefMode('veg')">🥬 சைவம் (Veg)</button>
-<button id="btnPrefNonVeg" class="secondary" onclick="setPrefMode('nonveg')">🍗 அசைவம் (Non-Veg)</button>
+<button id="btnPrefAll" onclick="__dsm_1_setPrefMode('all')">எல்லாம்</button>
+<button id="btnPrefVeg" class="secondary" onclick="__dsm_1_setPrefMode('veg')">🥬 சைவம் (Veg)</button>
+<button id="btnPrefNonVeg" class="secondary" onclick="__dsm_1_setPrefMode('nonveg')">🍗 அசைவம் (Non-Veg)</button>
 </div>
 <label for="daySelect">நாள் தேர்வு செய்யவும்</label>
 <select id="daySelect"></select>
 <div class="actions">
-<button onclick="changeDay(-1)">← முந்தைய நாள்</button>
-<button onclick="changeDay(1)">அடுத்த நாள் →</button>
+<button onclick="__dsm_1_changeDay(-1)">← முந்தைய நாள்</button>
+<button onclick="__dsm_1_changeDay(1)">அடுத்த நாள் →</button>
 </div>
 <div class="auto-day-info">
 <span id="autoDayStatusText"></span>
-<button class="secondary" onclick="resetStartToToday()">இன்றைய நாளிலிருந்து தொடங்கு</button>
+<button class="secondary" onclick="__dsm_1_resetStartToToday()">இன்றைய நாளிலிருந்து தொடங்கு</button>
 </div>
 </div>
 
@@ -340,14 +417,14 @@ body{background:white}
 <span class="tag" id="groceryRangeTag">இன்றைய நாள்</span>
 </div>
 <div class="grocery-controls">
-<button id="btnRangeDay" onclick="setGroceryMode('day')">தேர்ந்தெடுத்த நாள்</button>
-<button id="btnRangeWeek" class="secondary" onclick="setGroceryMode('week')">இந்த வாரம் (7 நாட்கள்)</button>
-<button class="secondary" onclick="copyGroceryList()">📋 நகலெடு</button>
+<button id="btnRangeDay" onclick="__dsm_1_setGroceryMode('day')">தேர்ந்தெடுத்த நாள்</button>
+<button id="btnRangeWeek" class="secondary" onclick="__dsm_1_setGroceryMode('week')">இந்த வாரம் (7 நாட்கள்)</button>
+<button class="secondary" onclick="__dsm_1_copyGroceryList()">📋 நகலெடு</button>
 </div>
 <div class="copy-msg" id="copyStatus"></div>
 <div id="groceryListContainer"></div>
 <div class="actions" style="margin-top:10px">
-<button class="secondary" onclick="clearCheckedGroceries()">டிக் செய்தவற்றை அழி</button>
+<button class="secondary" onclick="__dsm_1_clearCheckedGroceries()">டிக் செய்தவற்றை அழி</button>
 </div>
 </div>
 
@@ -361,14 +438,14 @@ body{background:white}
 
 <div class="tip-grid">
 <div class="tip">
-<h3>🍊 இரும்புச்சத்து & வைட்டமின்-சி இணைப்பு</h3>
+<h3>🍊 இரும்புச்சத்து &amp; வைட்டமின்-சி இணைப்பு</h3>
 கீரை, பயறு அல்லது சிறுதானிய உணவுகளுடன் கொய்யாப்பழம், ஆரஞ்சு அல்லது
 நெல்லிக்காய்/எலுமிச்சை சேர்க்கும்போது உடலில் இரும்புச்சத்து நன்கு உறிஞ்சப்படும்.
 டீ மற்றும் காபியை உணவு உட்கொண்ட உடனேயே குடிப்பதைத் தவிர்க்கவும்.
 </div>
 
 <div class="tip">
-<h3>🌿 செரிமானம் & மலச்சிக்கல் நிவாரணம்</h3>
+<h3>🌿 செரிமானம் &amp; மலச்சிக்கல் நிவாரணம்</h3>
 நாள் முழுவதும் தண்ணீர், நார்ச்சத்து நிறைந்த காய்கறிகள், முழுப் பழங்கள் மற்றும்
 மிதமான நடைப்பயிற்சி மலச்சிக்கலைக் குறைக்க உதவும். இரவு உணவைச் சற்று
 முன்கூட்டியே எடுத்துக்கொள்வது நெஞ்செரிச்சலைத் தடுக்க உதவும்.
@@ -386,7 +463,7 @@ body{background:white}
 </div>
 
 <div class="tip">
-<h3>🚶 நடைப்பயிற்சி & மருத்துவ எச்சரிக்கை</h3>
+<h3>🚶 நடைப்பயிற்சி &amp; மருத்துவ எச்சரிக்கை</h3>
 காலை மற்றும் மாலை
 10–15 நிமிடங்கள் வசதியான வேகத்தில் நடக்கலாம்.
 கடுமையான வயிற்று வலி, இரத்தப்போக்கு, தலைச்சுற்றல்/மயக்கம், மூச்சுத்திணறல்
@@ -394,17 +471,378 @@ body{background:white}
 </div>
 
 <!-- Recipe Modal -->
-<div class="modal-backdrop" id="recipeModal" onclick="closeRecipeModal(event)">
+<div class="modal-backdrop" id="recipeModal" onclick="__dsm_1_closeRecipeModal(event)">
 <div class="modal-sheet" onclick="event.stopPropagation()">
 <div class="modal-header">
 <h3 id="modalTitle">செய்முறை</h3>
-<button class="modal-close" onclick="closeRecipeModal()">✕</button>
+<button class="modal-close" onclick="__dsm_1_closeRecipeModal()">✕</button>
 </div>
 <div id="modalContent"></div>
 </div>
 </div>
 
+
+
+</div></section>
+
+<section data-single-merge-doc="2" class="dsm-active">
+  <div class="app-shell">
+    <!-- Top App Bar (Single Sidebar Button Only) -->
+    <header class="h-[52px] bg-emerald-700 text-white px-3 flex items-center justify-between shrink-0 shadow-sm z-50">
+      <div class="flex items-center gap-2.5">
+        <button id="btnSidebarToggle" type="button" aria-label="பக்கப்பட்டி திற/மூடு" class="p-2 rounded-lg bg-emerald-800/80 hover:bg-emerald-900 active:scale-95 transition flex items-center justify-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <div class="flex items-center gap-2">
+          <img id="headerLogo" alt="Logo" class="w-7 h-7 rounded-md bg-white/10 p-0.5">
+          <div>
+            <h1 class="text-sm sm:text-base font-bold leading-tight">தினசரி சமையல் திட்டம்</h1>
+            <p class="text-[10px] text-emerald-100 leading-none">இன்றைய காலை &amp; இரவு உணவு</p>
+          </div>
+        </div>
+      </div>
+
+      <span id="headerStockBadge" class="text-[11px] font-semibold bg-emerald-800/90 border border-emerald-500/40 px-2.5 py-1 rounded-full">
+        0 பொருட்கள்
+      </span>
+    </header>
+
+    <div class="app-body">
+      <!-- Backdrop for Mobile Sidebar -->
+      <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+      <!-- Left Sidebar -->
+      <aside id="appSidebar" class="sidebar">
+        <div class="flex-1 overflow-y-auto p-3 space-y-3">
+
+          <!-- 1. Collapsible Gemini API Module -->
+          <div class="border border-slate-200 rounded-xl bg-slate-50/80 overflow-hidden">
+            <button id="btnToggleApi" type="button" class="w-full px-3 py-2.5 flex items-center justify-between text-left bg-slate-100/80 hover:bg-slate-200/60 transition">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-amber-500" id="apiStatusDot"></span>
+                <span class="text-xs font-bold text-slate-800">Gemini API அமைப்புகள்</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span id="apiStatusText" class="text-[10px] font-semibold text-amber-700 bg-amber-100 px-1.5 py-0.5 rounded">இணைக்கவில்லை</span>
+                <svg id="apiChevron" class="w-4 h-4 text-slate-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+            </button>
+
+            <div id="apiPanelBody" class="p-3 space-y-2 border-t border-slate-200 bg-white">
+              <label class="block text-[11px] font-medium text-slate-600">Gemini API Key (உங்கள் உலாவியில் மட்டும் சேமிக்கப்படும்)</label>
+              <div class="flex gap-1.5">
+                <input id="inputApiKey" type="password" placeholder="AIzaSy..." class="flex-1 text-xs px-2.5 py-1.5 border border-slate-300 rounded-lg focus:outline-none focus:border-emerald-600">
+                <button id="btnSaveApi" type="button" class="px-3 py-1.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold rounded-lg transition">சேமி</button>
+              </div>
+              <div class="flex items-center justify-between text-[10px] text-slate-500">
+                <span id="activeModelLabel">மாடல்: தானியங்கி தேர்வு</span>
+                <button id="btnClearApi" type="button" class="text-rose-600 hover:underline">நீக்கு</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Cooking Preferences -->
+          <div class="border border-slate-200 rounded-xl p-2.5 bg-white space-y-2">
+            <div class="text-xs font-bold text-slate-800">சமையல் விருப்பங்கள்</div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[10px] text-slate-500 mb-0.5">உணவு வகை</label>
+                <select id="selectDiet" class="w-full text-xs border border-slate-300 rounded-lg px-2 py-1.5 bg-white">
+                  <option value="veg">சைவம் மட்டும்</option>
+                  <option value="nonveg">சைவம் &amp; அசைவம்</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-500 mb-0.5">நபர்கள் எண்ணிக்கை</label>
+                <input id="inputServings" type="number" min="1" max="20" value="3" class="w-full text-xs border border-slate-300 rounded-lg px-2 py-1.5">
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Pantry Inventory Section -->
+          <div id="sidebarPantrySection" class="border border-slate-200 rounded-xl p-2.5 bg-white space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-800">சமையலறைப் பொருட்கள்</span>
+              <div class="flex gap-1.5">
+                <button id="btnSelectBasics" type="button" class="text-[10px] px-2 py-0.5 bg-emerald-50 text-emerald-700 border border-emerald-200 rounded font-medium">அடிப்படை</button>
+                <button id="btnClearAllStock" type="button" class="text-[10px] px-2 py-0.5 bg-rose-50 text-rose-700 border border-rose-200 rounded font-medium">அனைத்தும் நீக்கு</button>
+              </div>
+            </div>
+
+            <!-- Add Custom Ingredient -->
+            <div class="flex gap-1.5">
+              <input id="inputNewIngredient" type="text" placeholder="புதிய பொருள் சேர் (எ.கா. காளான்)..." class="flex-1 text-xs px-2.5 py-1.5 border border-slate-300 rounded-lg focus:outline-none focus:border-emerald-600">
+              <button id="btnAddIngredient" type="button" class="px-2.5 py-1.5 bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold rounded-lg">+ சேர்</button>
+            </div>
+
+            <!-- Search Pantry -->
+            <input id="inputSearchPantry" type="text" placeholder="பொருளைத் தேடு..." class="w-full text-xs px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-600">
+
+            <!-- Categorized Ingredients -->
+            <div id="pantryCategoriesContainer" class="space-y-3 pt-1"></div>
+          </div>
+
+          <!-- 4. Shopping List Section -->
+          <div id="sidebarShoppingSection" class="border border-amber-200 rounded-xl p-2.5 bg-amber-50/50 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-amber-900">கடைக்கு வாங்க வேண்டியவை (<span id="shopCountLabel">0</span>)</span>
+              <button id="btnClearShopping" type="button" class="text-[10px] text-amber-800 hover:underline">பட்டியல் அழி</button>
+            </div>
+            <div class="flex gap-1.5">
+              <input id="inputNewShopItem" type="text" placeholder="வாங்க வேண்டிய பொருள்..." class="flex-1 text-xs px-2 py-1.5 bg-white border border-amber-300 rounded-lg focus:outline-none">
+              <button id="btnAddShopItem" type="button" class="px-2.5 py-1.5 bg-amber-600 text-white text-xs font-semibold rounded-lg">+</button>
+            </div>
+            <div id="shoppingListContainer" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+        </div>
+      </aside>
+
+      <!-- Main View Area -->
+      <main id="mainContentArea" class="main-content">
+        <div class="max-w-5xl mx-auto space-y-3">
+
+          <!-- Active Pantry Bar & Generate Action -->
+          <div class="bg-white border border-slate-200 rounded-xl p-3 shadow-xs space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="text-sm font-bold text-slate-900">இன்று கையிருப்பில் உள்ள பொருட்கள்</h2>
+                <p class="text-[11px] text-slate-500">தீர்ந்துபோன பொருளைக் கிளிக் செய்தால் உடனடியாக நீக்கப்படும்</p>
+              </div>
+              <button id="btnGenerateMeals" type="button" class="px-3.5 py-2 bg-emerald-700 hover:bg-emerald-800 active:scale-95 text-white text-xs font-bold rounded-lg shadow-xs flex items-center gap-1.5 transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+                <span>இன்றைய உணவு பரிந்துரை உருவாக்கு</span>
+              </button>
+            </div>
+
+            <!-- Active Stock Chips -->
+            <div id="activeStockChips" class="flex flex-wrap gap-1.5 pt-1 border-t border-slate-100"></div>
+          </div>
+
+          <!-- Status / Loading / Error Banner -->
+          <div id="statusBanner" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-900 px-3 py-2.5 rounded-xl text-xs flex items-center gap-2">
+            <svg id="statusSpinner" class="w-4 h-4 animate-spin text-emerald-700 shrink-0" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+            <span id="statusBannerText">உங்களிடம் உள்ள பொருட்களுக்கு ஏற்ற உணவுகளை உருவாக்குகிறது...</span>
+          </div>
+
+          <!-- Breakfast & Dinner 2-Column Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">
+            <!-- Breakfast Column -->
+            <section class="bg-white border border-slate-200 rounded-xl p-3 space-y-2.5">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                  <h3 class="text-sm font-bold text-slate-900">இன்றைய காலை உணவு</h3>
+                </div>
+                <span id="breakfastCount" class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">0 விருப்பங்கள்</span>
+              </div>
+              <div id="breakfastList" class="space-y-2.5"></div>
+            </section>
+
+            <!-- Dinner Column -->
+            <section class="bg-white border border-slate-200 rounded-xl p-3 space-y-2.5">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+                  <h3 class="text-sm font-bold text-slate-900">இன்றைய இரவு உணவு</h3>
+                </div>
+                <span id="dinnerCount" class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full">0 விருப்பங்கள்</span>
+              </div>
+              <div id="dinnerList" class="space-y-2.5"></div>
+            </section>
+          </div>
+
+        </div>
+      </main>
+    </div>
+
+    <!-- Mobile Fixed Bottom Navigation -->
+    <nav class="mobile-bottom-nav" aria-label="கீழ் வழிசெலுத்தல்">
+      <button id="navTodayMeals" type="button" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-emerald-700 font-bold text-[11px]">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+        </svg>
+        <span>இன்றைய உணவு</span>
+      </button>
+
+      <button id="navPantry" type="button" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-slate-600 font-medium text-[11px]">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+        </svg>
+        <span>பொருட்கள்</span>
+      </button>
+
+      <button id="navShopping" type="button" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-slate-600 font-medium text-[11px] relative">
+        <div class="relative">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+          </svg>
+          <span id="mobileShopBadge" class="hidden absolute -top-1.5 -right-2 bg-amber-600 text-white text-[9px] font-bold px-1 rounded-full">0</span>
+        </div>
+        <span>வாங்க வேண்டியவை</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Recipe Details Modal -->
+  <div id="recipeModal_m2_2" class="hidden fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl max-h-[88dvh] flex flex-col overflow-hidden shadow-xl">
+      <div class="px-4 py-3 bg-emerald-700 text-white flex items-center justify-between shrink-0">
+        <div>
+          <span id="modalMealTag" class="text-[10px] uppercase tracking-wider bg-emerald-800 px-2 py-0.5 rounded font-semibold">காலை உணவு</span>
+          <h3 id="modalRecipeTitle" class="text-base font-bold mt-0.5">உணவுப் பெயர்</h3>
+        </div>
+        <button id="btnCloseModal" type="button" class="p-1.5 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-4 overflow-y-auto space-y-3 text-xs leading-relaxed">
+        <div class="flex flex-wrap gap-2 text-[11px]">
+          <span id="modalTime" class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md font-medium">20 நிமிடம்</span>
+          <span id="modalServings" class="bg-emerald-50 text-emerald-800 px-2.5 py-1 rounded-md font-medium">3 நபர்களுக்கு</span>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-slate-900 text-xs mb-1.5">தேவையான பொருட்கள்:</h4>
+          <ul id="modalIngredients" class="list-disc list-inside space-y-1 text-slate-700 bg-slate-50 p-2.5 rounded-xl border border-slate-200"></ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-slate-900 text-xs mb-1.5">செய்முறை:</h4>
+          <ol id="modalSteps" class="list-decimal list-inside space-y-1.5 text-slate-700"></ol>
+        </div>
+
+        <div id="modalSideDishBox" class="bg-amber-50 border border-amber-200 rounded-xl p-2.5 text-amber-900">
+          <span class="font-bold">பொருத்தமான தொடுகறி / சட்னி: </span>
+          <span id="modalSideDish"></span>
+        </div>
+      </div>
+
+      <div class="p-3 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
+        <button id="btnCloseModalBottom" type="button" class="px-4 py-2 bg-slate-800 text-white text-xs font-semibold rounded-lg">மூடு</button>
+      </div>
+    </div>
+  </div>
+
+  
+
+</section>
+</main>
+</div>
+<script src="https://cdn.tailwindcss.com"></script>
 <script>
+var slugMap={};
+function showDsmModule(idx){
+var sections=document.querySelectorAll('[data-single-merge-doc]');
+var tabs=document.querySelectorAll('#dev-single-merge-nav .dsm-tab');
+sections.forEach(function(s){s.classList.toggle('dsm-active',s.getAttribute('data-single-merge-doc')===String(idx));});
+tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-dsm-target')===String(idx));});
+window.scrollTo(0,0);
+if(window.innerWidth<=760){var _app=document.getElementById('dev-single-merge-app');var _tgl=document.getElementById('dsm-toggle');if(_app&&!_app.classList.contains('dsm-nav-hidden')){_app.classList.add('dsm-nav-hidden');if(_tgl){_tgl.setAttribute('aria-expanded','false');}}}
+window.dispatchEvent(new Event('resize'));
+try{document.dispatchEvent(new CustomEvent('dsm-module-shown',{detail:{index:String(idx)}}));}catch(e){}
+}
+document.getElementById('dev-single-merge-nav').addEventListener('click',function(e){
+var btn=e.target.closest('.dsm-tab');
+if(btn)showDsmModule(btn.getAttribute('data-dsm-target'));
+});
+document.addEventListener('click',function(e){
+var a=e.target.closest('a[href]');
+if(!a)return;
+var href=(a.getAttribute('href')||'').trim();
+if(!href||href.charAt(0)==='#'||/^(https?:|mailto:|tel:|javascript:)/i.test(href))return;
+if(/\.html?([?#].*)?$/i.test(href)){
+e.preventDefault();
+var slug=href.split(/[?#]/)[0].replace(/^\.\//,'').replace(/\.html?$/i,'').toLowerCase();
+if(slugMap[slug]){showDsmModule(slugMap[slug]);return;}
+var linkText=(a.textContent||'').trim().toLowerCase();
+var tabs=Array.from(document.querySelectorAll('#dev-single-merge-nav .dsm-tab'));
+var matched=tabs.find(function(t){return linkText&&t.textContent.toLowerCase().indexOf(linkText)>=0;});
+if(matched)showDsmModule(matched.getAttribute('data-dsm-target'));
+}
+},true);
+var dsmToggle=document.getElementById('dsm-toggle');
+var dsmApp=document.getElementById('dev-single-merge-app');
+function toggleDsmNav(){
+var hidden=dsmApp.classList.toggle('dsm-nav-hidden');
+if(dsmToggle){dsmToggle.setAttribute('aria-expanded',String(!hidden));}
+}
+if(dsmToggle)dsmToggle.addEventListener('click',toggleDsmNav);
+
+var _origShowDsm = showDsmModule;
+showDsmModule = function(idx){
+ _origShowDsm(idx);
+ var _h=document.getElementById('dsm-home'); if(_h) _h.style.display='none';
+ var _e=document.getElementById('dsm-empty'); if(_e) _e.style.display='none';
+ try{
+  var _tabs=Array.from(document.querySelectorAll('#dev-single-merge-nav .dsm-tab'));
+  var _t=_tabs.find(function(t){return t.getAttribute('data-dsm-target')===String(idx);});
+  var _name=_t?_t.textContent.trim():'Tool '+idx;
+  var _key='dsm-recent-v1';
+  var _arr=[]; try{_arr=JSON.parse(localStorage.getItem(_key)||'[]');}catch(e){_arr=[];}
+  _arr=_arr.filter(function(x){return x.id!==String(idx);});
+  _arr.unshift({id:String(idx),name:_name});
+  _arr=_arr.slice(0,3);
+  try{localStorage.setItem(_key,JSON.stringify(_arr));}catch(e){}
+  var _rl=document.getElementById('dsm-recent-list');
+  if(_rl){ _rl.innerHTML=''; if(!_arr.length){_rl.textContent='onnum illa';} else { _arr.forEach(function(r){ var _b=document.createElement('button'); _b.type='button'; _b.textContent=r.name; _b.addEventListener('click',function(){showDsmModule(r.id);}); _rl.appendChild(_b); }); } }
+ }catch(e){}
+};
+var _search=document.getElementById('dsm-search');
+if(_search){ _search.addEventListener('input',function(){ var _q=(_search.value||'').toLowerCase().trim(); document.querySelectorAll('#dev-single-merge-nav .dsm-tab-row, #dev-single-merge-nav .dsm-tab').forEach(function(el){ if(el.classList.contains('dsm-tab-row')){ var _tab=el.querySelector('.dsm-tab'); var _txt=_tab?(_tab.textContent||'').toLowerCase():''; el.style.display=_txt.indexOf(_q)>=0?'flex':'none'; } else if(!el.closest('.dsm-tab-row')){ var _txt2=(el.textContent||'').toLowerCase(); el.style.display=_txt2.indexOf(_q)>=0?'block':'none'; } }); }); }
+function _dsmApplyFavs(){
+ try{
+  var _favKey='dsm-fav-v1'; var _favs=[]; try{_favs=JSON.parse(localStorage.getItem(_favKey)||'[]');}catch(e){_favs=[];}
+  var _nav=document.getElementById('dev-single-merge-nav');
+  if(!_nav) return;
+  document.querySelectorAll('.dsm-fav').forEach(function(btn){ var _id=btn.getAttribute('data-dsm-fav'); var _is=_favs.indexOf(String(_id))>=0; btn.textContent=_is?'★':'☆'; btn.classList.toggle('active',_is); });
+  var _rows=Array.from(_nav.querySelectorAll('.dsm-tab-row'));
+  _rows.sort(function(a,b){ var _a=_favs.indexOf(String(a.getAttribute('data-dsm-row'))); var _b=_favs.indexOf(String(b.getAttribute('data-dsm-row'))); var _av=_a>=0?0:1; var _bv=_b>=0?0:1; return _av-_bv; });
+  _rows.forEach(function(r){ _nav.appendChild(r); });
+ }catch(e){}
+}
+document.querySelectorAll('.dsm-fav').forEach(function(btn){ btn.addEventListener('click',function(e){ e.stopPropagation(); var _id=btn.getAttribute('data-dsm-fav'); var _k='dsm-fav-v1'; var _f=[]; try{_f=JSON.parse(localStorage.getItem(_k)||'[]');}catch(e){_f=[];} var _i=_f.indexOf(String(_id)); if(_i>=0){_f.splice(_i,1);} else {_f.unshift(String(_id));} try{localStorage.setItem(_k,JSON.stringify(_f));}catch(e){} _dsmApplyFavs(); }); });
+_dsmApplyFavs();
+try{ var _rk='dsm-recent-v1'; var _ra=JSON.parse(localStorage.getItem(_rk)||'[]'); var _rl2=document.getElementById('dsm-recent-list'); if(_rl2&&_ra.length){ _rl2.innerHTML=''; _ra.forEach(function(r){ var _b=document.createElement('button'); _b.type='button'; _b.textContent=r.name; _b.addEventListener('click',function(){showDsmModule(r.id);}); _rl2.appendChild(_b); }); } }catch(e){}
+document.querySelectorAll('.dsm-home-card').forEach(function(card){ card.addEventListener('click',function(){ showDsmModule(card.getAttribute('data-dsm-home-target')); }); });
+var _full=document.getElementById('dsm-act-full'); if(_full){ _full.addEventListener('click',function(){ if(document.fullscreenElement){ document.exitFullscreen(); } else { document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen(); } }); }
+var _pr=document.getElementById('dsm-act-print'); if(_pr){ _pr.addEventListener('click',function(){ window.print(); }); }
+var _dl=document.getElementById('dsm-act-download'); if(_dl){ _dl.addEventListener('click',function(){ var _blob=new Blob(['<!DOCTYPE html>\n'+document.documentElement.outerHTML],{type:'text/html'}); var _u=URL.createObjectURL(_blob); var _a=document.createElement('a'); _a.href=_u; _a.download='merged-single.html'; _a.click(); setTimeout(function(){URL.revokeObjectURL(_u);},1000); }); }
+var _cp=document.getElementById('dsm-act-copy'); if(_cp){ _cp.addEventListener('click',function(){ var _active=document.querySelector('[data-single-merge-doc].dsm-active'); var _id=_active?_active.getAttribute('data-single-merge-doc'):''; var _link=location.href.split('#')[0]+'#tool-'+_id; if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(_link).then(function(){ _cp.textContent='Copied!'; setTimeout(function(){_cp.textContent='Copy Link';},1200); }); } else { var _ta=document.createElement('textarea'); _ta.value=_link; document.body.appendChild(_ta); _ta.select(); document.execCommand('copy'); _ta.remove(); } }); }
+var _rlBtn=document.getElementById('dsm-act-reload'); if(_rlBtn){ _rlBtn.addEventListener('click',function(){ location.reload(); }); }
+
+</script>
+<script>
+(function(){
+try{
+var __dsmRealDoc=window.document;
+var __dsmScope=__dsmRealDoc.querySelector('[data-single-merge-doc="1"]');
+var __dsmPrevOnload=window.onload;
+var document=new Proxy(__dsmRealDoc,{
+get:function(t,prop){
+if(prop==="getElementById"){return function(id){try{if(__dsmScope){var all=__dsmScope.querySelectorAll("[id]");for(var i=0;i<all.length;i++){if(all[i].id===String(id))return all[i];}}}catch(e){}return t.getElementById(id);};}
+if(prop==="querySelector"){return function(sel){try{if(__dsmScope){var el=__dsmScope.querySelector(sel);if(el)return el;}}catch(e){}return t.querySelector(sel);};}
+if(prop==="querySelectorAll"){return function(sel){try{if(__dsmScope){var els=__dsmScope.querySelectorAll(sel);if(els&&els.length)return els;}}catch(e){}return t.querySelectorAll(sel);};}
+if(prop==="getElementsByClassName"){return function(cls){try{if(__dsmScope){var els=__dsmScope.getElementsByClassName(cls);if(els&&els.length)return els;}}catch(e){}return t.getElementsByClassName(cls);};}
+if(prop==="getElementsByTagName"){return function(tag){try{if(__dsmScope){var els=__dsmScope.getElementsByTagName(tag);if(els&&els.length)return els;}}catch(e){}return t.getElementsByTagName(tag);};}
+var v=t[prop];return (typeof v==="function")?v.bind(t):v;
+},
+set:function(t,prop,val){t[prop]=val;return true;},
+has:function(t,prop){return prop in t;}
+});
+
 function createPngIcon(size) {
   const canvas = document.createElement("canvas");
   canvas.width = size;
@@ -1622,6 +2060,1051 @@ function copyGroceryList() {
 const initialAutoDay = getAutoDayIndex();
 select.value = initialAutoDay;
 renderDay(initialAutoDay);
+
+if(typeof createPngIcon!=="undefined"){window.__dsm_1_createPngIcon=createPngIcon;if(typeof window.createPngIcon==="undefined")window.createPngIcon=createPngIcon;}
+if(typeof getLocalDateKey!=="undefined"){window.__dsm_1_getLocalDateKey=getLocalDateKey;if(typeof window.getLocalDateKey==="undefined")window.getLocalDateKey=getLocalDateKey;}
+if(typeof parseDateKey!=="undefined"){window.__dsm_1_parseDateKey=parseDateKey;if(typeof window.parseDateKey==="undefined")window.parseDateKey=parseDateKey;}
+if(typeof ensureStartDate!=="undefined"){window.__dsm_1_ensureStartDate=ensureStartDate;if(typeof window.ensureStartDate==="undefined")window.ensureStartDate=ensureStartDate;}
+if(typeof getAutoDayIndex!=="undefined"){window.__dsm_1_getAutoDayIndex=getAutoDayIndex;if(typeof window.getAutoDayIndex==="undefined")window.getAutoDayIndex=getAutoDayIndex;}
+if(typeof resetStartToToday!=="undefined"){window.__dsm_1_resetStartToToday=resetStartToToday;if(typeof window.resetStartToToday==="undefined")window.resetStartToToday=resetStartToToday;}
+if(typeof getRecipeForMeal!=="undefined"){window.__dsm_1_getRecipeForMeal=getRecipeForMeal;if(typeof window.getRecipeForMeal==="undefined")window.getRecipeForMeal=getRecipeForMeal;}
+if(typeof renderRecipeDetailsHtml!=="undefined"){window.__dsm_1_renderRecipeDetailsHtml=renderRecipeDetailsHtml;if(typeof window.renderRecipeDetailsHtml==="undefined")window.renderRecipeDetailsHtml=renderRecipeDetailsHtml;}
+if(typeof openRecipeModal!=="undefined"){window.__dsm_1_openRecipeModal=openRecipeModal;if(typeof window.openRecipeModal==="undefined")window.openRecipeModal=openRecipeModal;}
+if(typeof closeRecipeModal!=="undefined"){window.__dsm_1_closeRecipeModal=closeRecipeModal;if(typeof window.closeRecipeModal==="undefined")window.closeRecipeModal=closeRecipeModal;}
+if(typeof isMealDone!=="undefined"){window.__dsm_1_isMealDone=isMealDone;if(typeof window.isMealDone==="undefined")window.isMealDone=isMealDone;}
+if(typeof toggleMealDone!=="undefined"){window.__dsm_1_toggleMealDone=toggleMealDone;if(typeof window.toggleMealDone==="undefined")window.toggleMealDone=toggleMealDone;}
+if(typeof getMealDescription!=="undefined"){window.__dsm_1_getMealDescription=getMealDescription;if(typeof window.getMealDescription==="undefined")window.getMealDescription=getMealDescription;}
+if(typeof setPrefMode!=="undefined"){window.__dsm_1_setPrefMode=setPrefMode;if(typeof window.setPrefMode==="undefined")window.setPrefMode=setPrefMode;}
+if(typeof getMealPrepAdvice!=="undefined"){window.__dsm_1_getMealPrepAdvice=getMealPrepAdvice;if(typeof window.getMealPrepAdvice==="undefined")window.getMealPrepAdvice=getMealPrepAdvice;}
+if(typeof updateTopReminderBanner!=="undefined"){window.__dsm_1_updateTopReminderBanner=updateTopReminderBanner;if(typeof window.updateTopReminderBanner==="undefined")window.updateTopReminderBanner=updateTopReminderBanner;}
+if(typeof renderDay!=="undefined"){window.__dsm_1_renderDay=renderDay;if(typeof window.renderDay==="undefined")window.renderDay=renderDay;}
+if(typeof changeDay!=="undefined"){window.__dsm_1_changeDay=changeDay;if(typeof window.changeDay==="undefined")window.changeDay=changeDay;}
+if(typeof switchTab!=="undefined"){window.__dsm_1_switchTab=switchTab;if(typeof window.switchTab==="undefined")window.switchTab=switchTab;}
+if(typeof setGroceryMode!=="undefined"){window.__dsm_1_setGroceryMode=setGroceryMode;if(typeof window.setGroceryMode==="undefined")window.setGroceryMode=setGroceryMode;}
+if(typeof extractGroceries!=="undefined"){window.__dsm_1_extractGroceries=extractGroceries;if(typeof window.extractGroceries==="undefined")window.extractGroceries=extractGroceries;}
+if(typeof renderGrocery!=="undefined"){window.__dsm_1_renderGrocery=renderGrocery;if(typeof window.renderGrocery==="undefined")window.renderGrocery=renderGrocery;}
+if(typeof toggleGroceryItem!=="undefined"){window.__dsm_1_toggleGroceryItem=toggleGroceryItem;if(typeof window.toggleGroceryItem==="undefined")window.toggleGroceryItem=toggleGroceryItem;}
+if(typeof clearCheckedGroceries!=="undefined"){window.__dsm_1_clearCheckedGroceries=clearCheckedGroceries;if(typeof window.clearCheckedGroceries==="undefined")window.clearCheckedGroceries=clearCheckedGroceries;}
+if(typeof copyGroceryList!=="undefined"){window.__dsm_1_copyGroceryList=copyGroceryList;if(typeof window.copyGroceryList==="undefined")window.copyGroceryList=copyGroceryList;}
+if(typeof canvas!=="undefined"){window.__dsm_1_canvas=canvas;if(typeof window.canvas==="undefined")window.canvas=canvas;}
+if(typeof ctx!=="undefined"){window.__dsm_1_ctx=ctx;if(typeof window.ctx==="undefined")window.ctx=ctx;}
+if(typeof grad!=="undefined"){window.__dsm_1_grad=grad;if(typeof window.grad==="undefined")window.grad=grad;}
+if(typeof icon192!=="undefined"){window.__dsm_1_icon192=icon192;if(typeof window.icon192==="undefined")window.icon192=icon192;}
+if(typeof icon512!=="undefined"){window.__dsm_1_icon512=icon512;if(typeof window.icon512==="undefined")window.icon512=icon512;}
+if(typeof manifestObj!=="undefined"){window.__dsm_1_manifestObj=manifestObj;if(typeof window.manifestObj==="undefined")window.manifestObj=manifestObj;}
+if(typeof y!=="undefined"){window.__dsm_1_y=y;if(typeof window.y==="undefined")window.y=y;}
+if(typeof m!=="undefined"){window.__dsm_1_m=m;if(typeof window.m==="undefined")window.m=m;}
+if(typeof d!=="undefined"){window.__dsm_1_d=d;if(typeof window.d==="undefined")window.d=d;}
+if(typeof startKey!=="undefined"){window.__dsm_1_startKey=startKey;if(typeof window.startKey==="undefined")window.startKey=startKey;}
+if(typeof startDt!=="undefined"){window.__dsm_1_startDt=startDt;if(typeof window.startDt==="undefined")window.startDt=startDt;}
+if(typeof now!=="undefined"){window.__dsm_1_now=now;if(typeof window.now==="undefined")window.now=now;}
+if(typeof todayDt!=="undefined"){window.__dsm_1_todayDt=todayDt;if(typeof window.todayDt==="undefined")window.todayDt=todayDt;}
+if(typeof diffDays!=="undefined"){window.__dsm_1_diffDays=diffDays;if(typeof window.diffDays==="undefined")window.diffDays=diffDays;}
+if(typeof todayKey!=="undefined"){window.__dsm_1_todayKey=todayKey;if(typeof window.todayKey==="undefined")window.todayKey=todayKey;}
+if(typeof dailyReminders!=="undefined"){window.__dsm_1_dailyReminders=dailyReminders;if(typeof window.dailyReminders==="undefined")window.dailyReminders=dailyReminders;}
+if(typeof recipeDatabase!=="undefined"){window.__dsm_1_recipeDatabase=recipeDatabase;if(typeof window.recipeDatabase==="undefined")window.recipeDatabase=recipeDatabase;}
+if(typeof symHtml!=="undefined"){window.__dsm_1_symHtml=symHtml;if(typeof window.symHtml==="undefined")window.symHtml=symHtml;}
+if(typeof meal!=="undefined"){window.__dsm_1_meal=meal;if(typeof window.meal==="undefined")window.meal=meal;}
+if(typeof mealText!=="undefined"){window.__dsm_1_mealText=mealText;if(typeof window.mealText==="undefined")window.mealText=mealText;}
+if(typeof recipe!=="undefined"){window.__dsm_1_recipe=recipe;if(typeof window.recipe==="undefined")window.recipe=recipe;}
+if(typeof subHeader!=="undefined"){window.__dsm_1_subHeader=subHeader;if(typeof window.subHeader==="undefined")window.subHeader=subHeader;}
+if(typeof days!=="undefined"){window.__dsm_1_days=days;if(typeof window.days==="undefined")window.days=days;}
+if(typeof prefMode!=="undefined"){window.__dsm_1_prefMode=prefMode;if(typeof window.prefMode==="undefined")window.prefMode=prefMode;}
+if(typeof mealDoneLog!=="undefined"){window.__dsm_1_mealDoneLog=mealDoneLog;if(typeof window.mealDoneLog==="undefined")window.mealDoneLog=mealDoneLog;}
+if(typeof key!=="undefined"){window.__dsm_1_key=key;if(typeof window.key==="undefined")window.key=key;}
+if(typeof vegText!=="undefined"){window.__dsm_1_vegText=vegText;if(typeof window.vegText==="undefined")window.vegText=vegText;}
+if(typeof nonVegText!=="undefined"){window.__dsm_1_nonVegText=nonVegText;if(typeof window.nonVegText==="undefined")window.nonVegText=nonVegText;}
+if(typeof nextDayIdx!=="undefined"){window.__dsm_1_nextDayIdx=nextDayIdx;if(typeof window.nextDayIdx==="undefined")window.nextDayIdx=nextDayIdx;}
+if(typeof nextDayMeals!=="undefined"){window.__dsm_1_nextDayMeals=nextDayMeals;if(typeof window.nextDayMeals==="undefined")window.nextDayMeals=nextDayMeals;}
+if(typeof soakItems!=="undefined"){window.__dsm_1_soakItems=soakItems;if(typeof window.soakItems==="undefined")window.soakItems=soakItems;}
+if(typeof listText!=="undefined"){window.__dsm_1_listText=listText;if(typeof window.listText==="undefined")window.listText=listText;}
+if(typeof select!=="undefined"){window.__dsm_1_select=select;if(typeof window.select==="undefined")window.select=select;}
+if(typeof option!=="undefined"){window.__dsm_1_option=option;if(typeof window.option==="undefined")window.option=option;}
+if(typeof reminderText!=="undefined"){window.__dsm_1_reminderText=reminderText;if(typeof window.reminderText==="undefined")window.reminderText=reminderText;}
+if(typeof autoIdx!=="undefined"){window.__dsm_1_autoIdx=autoIdx;if(typeof window.autoIdx==="undefined")window.autoIdx=autoIdx;}
+if(typeof day!=="undefined"){window.__dsm_1_day=day;if(typeof window.day==="undefined")window.day=day;}
+if(typeof modeLabel!=="undefined"){window.__dsm_1_modeLabel=modeLabel;if(typeof window.modeLabel==="undefined")window.modeLabel=modeLabel;}
+if(typeof html!=="undefined"){window.__dsm_1_html=html;if(typeof window.html==="undefined")window.html=html;}
+if(typeof icons!=="undefined"){window.__dsm_1_icons=icons;if(typeof window.icons==="undefined")window.icons=icons;}
+if(typeof done!=="undefined"){window.__dsm_1_done=done;if(typeof window.done==="undefined")window.done=done;}
+if(typeof next!=="undefined"){window.__dsm_1_next=next;if(typeof window.next==="undefined")window.next=next;}
+if(typeof currentTab!=="undefined"){window.__dsm_1_currentTab=currentTab;if(typeof window.currentTab==="undefined")window.currentTab=currentTab;}
+if(typeof groceryMode!=="undefined"){window.__dsm_1_groceryMode=groceryMode;if(typeof window.groceryMode==="undefined")window.groceryMode=groceryMode;}
+if(typeof checkedItems!=="undefined"){window.__dsm_1_checkedItems=checkedItems;if(typeof window.checkedItems==="undefined")window.checkedItems=checkedItems;}
+if(typeof ingredientRules!=="undefined"){window.__dsm_1_ingredientRules=ingredientRules;if(typeof window.ingredientRules==="undefined")window.ingredientRules=ingredientRules;}
+if(typeof startIdx!=="undefined"){window.__dsm_1_startIdx=startIdx;if(typeof window.startIdx==="undefined")window.startIdx=startIdx;}
+if(typeof endIdx!=="undefined"){window.__dsm_1_endIdx=endIdx;if(typeof window.endIdx==="undefined")window.endIdx=endIdx;}
+if(typeof grouped!=="undefined"){window.__dsm_1_grouped=grouped;if(typeof window.grouped==="undefined")window.grouped=grouped;}
+if(typeof text!=="undefined"){window.__dsm_1_text=text;if(typeof window.text==="undefined")window.text=text;}
+if(typeof container!=="undefined"){window.__dsm_1_container=container;if(typeof window.container==="undefined")window.container=container;}
+if(typeof isChecked!=="undefined"){window.__dsm_1_isChecked=isChecked;if(typeof window.isChecked==="undefined")window.isChecked=isChecked;}
+if(typeof safeItem!=="undefined"){window.__dsm_1_safeItem=safeItem;if(typeof window.safeItem==="undefined")window.safeItem=safeItem;}
+if(typeof title!=="undefined"){window.__dsm_1_title=title;if(typeof window.title==="undefined")window.title=title;}
+if(typeof lines!=="undefined"){window.__dsm_1_lines=lines;if(typeof window.lines==="undefined")window.lines=lines;}
+if(typeof mark!=="undefined"){window.__dsm_1_mark=mark;if(typeof window.mark==="undefined")window.mark=mark;}
+if(typeof finalText!=="undefined"){window.__dsm_1_finalText=finalText;if(typeof window.finalText==="undefined")window.finalText=finalText;}
+if(typeof msg!=="undefined"){window.__dsm_1_msg=msg;if(typeof window.msg==="undefined")window.msg=msg;}
+if(typeof initialAutoDay!=="undefined"){window.__dsm_1_initialAutoDay=initialAutoDay;if(typeof window.initialAutoDay==="undefined")window.initialAutoDay=initialAutoDay;}
+if(typeof window.onload==="function"&&window.onload!==__dsmPrevOnload){var __dsmFn=window.onload;window.onload=__dsmPrevOnload;window.addEventListener("load",__dsmFn);}
+}catch(e){console.warn("Module 1 script error:",e);}
+})();
+
+</script>
+
+<script>
+(function(){
+try{
+var __dsmRealDoc=window.document;
+var __dsmScope=__dsmRealDoc.querySelector('[data-single-merge-doc="2"]');
+var __dsmPrevOnload=window.onload;
+var document=new Proxy(__dsmRealDoc,{
+get:function(t,prop){
+if(prop==="getElementById"){return function(id){try{if(__dsmScope){var all=__dsmScope.querySelectorAll("[id]");for(var i=0;i<all.length;i++){if(all[i].id===String(id))return all[i];}}}catch(e){}return t.getElementById(id);};}
+if(prop==="querySelector"){return function(sel){try{if(__dsmScope){var el=__dsmScope.querySelector(sel);if(el)return el;}}catch(e){}return t.querySelector(sel);};}
+if(prop==="querySelectorAll"){return function(sel){try{if(__dsmScope){var els=__dsmScope.querySelectorAll(sel);if(els&&els.length)return els;}}catch(e){}return t.querySelectorAll(sel);};}
+if(prop==="getElementsByClassName"){return function(cls){try{if(__dsmScope){var els=__dsmScope.getElementsByClassName(cls);if(els&&els.length)return els;}}catch(e){}return t.getElementsByClassName(cls);};}
+if(prop==="getElementsByTagName"){return function(tag){try{if(__dsmScope){var els=__dsmScope.getElementsByTagName(tag);if(els&&els.length)return els;}}catch(e){}return t.getElementsByTagName(tag);};}
+var v=t[prop];return (typeof v==="function")?v.bind(t):v;
+},
+set:function(t,prop,val){t[prop]=val;return true;},
+has:function(t,prop){return prop in t;}
+});
+
+    (function () {
+      'use strict';
+
+      // ==========================================
+      // 1. PWA Icon & Manifest Setup (GitHub Pages Ready)
+      // ==========================================
+      function initPWA() {
+        try {
+          const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" rx="112" fill="#047857"/>
+            <circle cx="256" cy="276" r="145" fill="#d97706"/>
+            <path d="M135 235h242c10 0 18 8 18 18v12c0 75-62 135-139 135s-139-60-139-135v-12c0-10 8-18 18-18z" fill="#b45309"/>
+            <ellipse cx="256" cy="235" rx="122" ry="24" fill="#fef3c7"/>
+            <path d="M210 175c0-25 20-35 20-60M256 165c0-28 22-38 22-65M302 175c0-25 20-35 20-60" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.9"/>
+            <path d="M320 190c28-18 58-10 68 12-26 14-54 8-68-12z" fill="#34d399"/>
+          </svg>`;
+
+          const svgUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
+          const headerLogo = document.getElementById('headerLogo');
+          if (headerLogo) headerLogo.src = svgUrl;
+
+          const canvas = document.createElement('canvas');
+          canvas.width = 512;
+          canvas.height = 512;
+          const ctx = canvas.getContext('2d');
+          const img = new Image();
+          img.onload = function () {
+            ctx.drawImage(img, 0, 0, 512, 512);
+            const png512 = canvas.toDataURL('image/png');
+            document.getElementById('dynamic-icon').href = png512;
+            document.getElementById('dynamic-apple-icon').href = png512;
+
+            const manifest = {
+              name: 'தினசரி சமையல் திட்டம்',
+              short_name: 'சமையல் திட்டம்',
+              description: 'கையிருப்புப் பொருட்களைக் கொண்டு இன்றைய காலை மற்றும் இரவு உணவுத் திட்டம்',
+              start_url: './',
+              scope: './',
+              display: 'standalone',
+              background_color: '#f8fafc',
+              theme_color: '#047857',
+              icons: [
+                { src: png512, sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
+                { src: png512, sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+              ]
+            };
+            const manifestDataUri = 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(manifest));
+            document.getElementById('dynamic-manifest').href = manifestDataUri;
+          };
+          img.src = svgUrl;
+        } catch (e) {
+          console.warn('PWA setup skipped:', e);
+        }
+      }
+
+      // ==========================================
+      // 2. Default Pantry Ingredients Only (No Default Recipes)
+      // ==========================================
+      const DEFAULT_CATEGORIES = {
+        'அரிசி & தானியங்கள்': ['பொன்னி அரிசி', 'பச்சரிசி', 'இட்லி அரிசி', 'வரகரிசி', 'சாமை அரிசி', 'ரவை', 'சேமியா', 'அவல்', 'கோதுமை மாவு', 'அரிசி மாவு', 'ராகி மாவு'],
+        'பருப்பு வகைகள்': ['துவரம் பருப்பு', 'உளுத்தம் பருப்பு', 'பாசிப்பருப்பு', 'கடலைப்பருப்பு', 'பாசிப்பயறு', 'கொண்டைக்கடலை', 'பொட்டுக்கடலை', 'வேர்க்கடலை'],
+        'காய்கறிகள்': ['வெங்காயம்', 'தக்காளி', 'உருளைக்கிழங்கு', 'கேரட்', 'பீன்ஸ்', 'கத்தரிக்காய்', 'வெண்டைக்காய்', 'முருங்கைக்காய்', 'பூசணிக்காய்', 'முட்டைக்கோஸ்', 'குடைமிளகாய்', 'பச்சை மிளகாய்', 'இஞ்சி', 'பூண்டு', 'எலுமிச்சை', 'தேங்காய்', 'கறிவேப்பிலை', 'கொத்தமல்லி'],
+        'மசாலா & அடிப்படை': ['சமையல் எண்ணெய்', 'நெய்', 'கடுகு', 'சீரகம்', 'மிளகு', 'மஞ்சள் தூள்', 'மிளகாய் தூள்', 'மல்லித் தூள்', 'சாம்பார் பொடி', 'ரசப்பொடி', 'கரம் மசாலா', 'புளி', 'வெல்லம்', 'உப்பு', 'பால்', 'தயிர்'],
+        'அசைவம்': ['முட்டை', 'சிக்கன்', 'மீன்']
+      };
+
+      const BASIC_ITEMS = ['பொன்னி அரிசி', 'உளுத்தம் பருப்பு', 'வெங்காயம்', 'தக்காளி', 'பச்சை மிளகாய்', 'கறிவேப்பிலை', 'சமையல் எண்ணெய்', 'கடுகு', 'சீரகம்', 'மஞ்சள் தூள்', 'மிளகாய் தூள்', 'உப்பு'];
+
+      // ==========================================
+      // 3. Application State & LocalStorage Keys
+      // ==========================================
+      const STORAGE_KEYS = {
+        STOCK: 'tamil_meal_pantry_stock_v4',
+        CUSTOM_ITEMS: 'tamil_meal_custom_items_v4',
+        SHOPPING: 'tamil_meal_shopping_v4',
+        API_KEY: 'tamil_meal_gemini_api_key',
+        DISCOVERED_MODELS: 'tamil_meal_discovered_models_v4',
+        PREFS: 'tamil_meal_prefs_v4',
+        LAST_MEALS: 'tamil_meal_last_generated_v4'
+      };
+
+      let state = {
+        stock: [],
+        customItems: [],
+        shopping: [],
+        apiKey: '',
+        discoveredModels: [],
+        activeModelName: '',
+        diet: 'veg',
+        servings: 3,
+        searchQuery: '',
+        apiPanelOpen: true,
+        meals: { breakfast: [], dinner: [] }
+      };
+
+      function loadState() {
+        try {
+          const savedStock = JSON.parse(localStorage.getItem(STORAGE_KEYS.STOCK));
+          state.stock = Array.isArray(savedStock) ? savedStock : [...BASIC_ITEMS];
+
+          const savedCustom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_ITEMS));
+          state.customItems = Array.isArray(savedCustom) ? savedCustom : [];
+
+          const savedShop = JSON.parse(localStorage.getItem(STORAGE_KEYS.SHOPPING));
+          state.shopping = Array.isArray(savedShop) ? savedShop : [];
+
+          const savedModels = JSON.parse(localStorage.getItem(STORAGE_KEYS.DISCOVERED_MODELS));
+          state.discoveredModels = Array.isArray(savedModels) ? savedModels : [];
+
+          state.apiKey = localStorage.getItem(STORAGE_KEYS.API_KEY) || '';
+          state.apiPanelOpen = !state.apiKey;
+
+          const savedPrefs = JSON.parse(localStorage.getItem(STORAGE_KEYS.PREFS));
+          if (savedPrefs) {
+            state.diet = savedPrefs.diet || 'veg';
+            state.servings = Number(savedPrefs.servings) || 3;
+          }
+
+          const savedMeals = JSON.parse(localStorage.getItem(STORAGE_KEYS.LAST_MEALS));
+          if (savedMeals && Array.isArray(savedMeals.breakfast) && Array.isArray(savedMeals.dinner)) {
+            state.meals = savedMeals;
+          }
+        } catch (e) {
+          state.stock = [...BASIC_ITEMS];
+        }
+      }
+
+      function saveState() {
+        localStorage.setItem(STORAGE_KEYS.STOCK, JSON.stringify(state.stock));
+        localStorage.setItem(STORAGE_KEYS.CUSTOM_ITEMS, JSON.stringify(state.customItems));
+        localStorage.setItem(STORAGE_KEYS.SHOPPING, JSON.stringify(state.shopping));
+        localStorage.setItem(STORAGE_KEYS.DISCOVERED_MODELS, JSON.stringify(state.discoveredModels));
+        localStorage.setItem(STORAGE_KEYS.PREFS, JSON.stringify({ diet: state.diet, servings: state.servings }));
+        localStorage.setItem(STORAGE_KEYS.LAST_MEALS, JSON.stringify(state.meals));
+      }
+
+      // ==========================================
+      // 4. Dynamic Model Discovery + Smart Fallback
+      // ==========================================
+      const FALLBACK_CANDIDATES = [
+        'gemini-4-carbon',
+        'gemini-4-neon',
+        'gemini-4-hydrogen',
+        'gemini-3.8-flash',
+        'gemini-3.5-flash',
+        'gemini-3.5-flash-lite',
+        'gemini-3.1-pro-preview',
+        'gemini-3-flash-preview'
+      ];
+
+      function rankModelName(name) {
+        const lower = name.toLowerCase();
+        let score = 0;
+
+        const majorMatch = lower.match(/gemini-(\d+)/);
+        if (majorMatch) {
+          score += Number(majorMatch[1]) * 1000;
+        }
+        const minorMatch = lower.match(/gemini-\d+\.(\d+)/);
+        if (minorMatch) {
+          score += Number(minorMatch[1]) * 100;
+        }
+
+        if (lower.includes('flash') && !lower.includes('lite')) score += 40;
+        if (lower.includes('lite')) score += 30;
+        if (lower.includes('pro')) score += 20;
+        if (!lower.includes('preview') && !lower.includes('exp')) score += 15;
+
+        return score;
+      }
+
+      function isTextGenerationModel(modelObj) {
+        const methods = modelObj.supportedGenerationMethods || [];
+        if (!methods.includes('generateContent')) return false;
+
+        const name = (modelObj.name || '').toLowerCase();
+        const excluded = ['image', 'imagen', 'veo', 'tts', 'live', 'embedding', 'aqa', 'audio'];
+        return !excluded.some(tag => name.includes(tag));
+      }
+
+      async function discoverAvailableModels(apiKey, forceRefresh = false) {
+        if (!forceRefresh && state.discoveredModels.length > 0) {
+          return state.discoveredModels;
+        }
+
+        try {
+          const url = `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`;
+          const res = await fetch(url);
+          if (!res.ok) {
+            return [...new Set([...state.discoveredModels, ...FALLBACK_CANDIDATES])];
+          }
+          const data = await res.json();
+          const list = Array.isArray(data.models) ? data.models : [];
+
+          const validNames = list
+            .filter(isTextGenerationModel)
+            .map(m => (m.name || '').replace(/^models\//, ''))
+            .filter(Boolean)
+            .sort((a, b) => rankModelName(b) - rankModelName(a));
+
+          const merged = [...new Set([...validNames, ...FALLBACK_CANDIDATES])];
+          state.discoveredModels = merged;
+          saveState();
+          return merged;
+        } catch (err) {
+          return [...new Set([...state.discoveredModels, ...FALLBACK_CANDIDATES])];
+        }
+      }
+
+      async function callGeminiWithFallback(prompt, forceRefreshModels = false) {
+        const candidateModels = await discoverAvailableModels(state.apiKey, forceRefreshModels);
+        let lastError = 'கிடைக்கக்கூடிய மாடல்களில் பதில் பெற முடியவில்லை.';
+
+        for (const model of candidateModels) {
+          try {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(state.apiKey)}`;
+            const res = await fetch(url, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                contents: [{ parts: [{ text: prompt }] }],
+                generationConfig: {
+                  temperature: 0.4,
+                  responseMimeType: 'application/json'
+                }
+              })
+            });
+
+            if (!res.ok) {
+              const errData = await res.json().catch(() => ({}));
+              lastError = errData?.error?.message || `${model} (HTTP ${res.status})`;
+              // If 404 (model not found), try refreshing model list once
+              if (res.status === 404 && !forceRefreshModels) {
+                state.discoveredModels = [];
+              }
+              continue;
+            }
+
+            const data = await res.json();
+            const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+            if (!rawText) continue;
+
+            const cleaned = rawText.replace(/```json|```/g, '').trim();
+            const parsed = JSON.parse(cleaned);
+            if (Array.isArray(parsed.breakfast) && Array.isArray(parsed.dinner)) {
+              state.activeModelName = model;
+              updateModelBadge();
+              return {
+                ok: true,
+                data: {
+                  breakfast: parsed.breakfast.map((item, idx) => ({ ...item, id: 'ai_b_' + idx, type: 'breakfast' })),
+                  dinner: parsed.dinner.map((item, idx) => ({ ...item, id: 'ai_d_' + idx, type: 'dinner' }))
+                }
+              };
+            }
+          } catch (err) {
+            lastError = err.message || 'இணைப்புப் பிழை';
+          }
+        }
+
+        // One final refresh attempt if all failed and wasn't refreshed yet
+        if (!forceRefreshModels) {
+          state.discoveredModels = [];
+          return callGeminiWithFallback(prompt, true);
+        }
+
+        return { ok: false, error: lastError };
+      }
+
+      async function generateMealsWithGemini() {
+        const stockList = state.stock.join(', ');
+        const dietText = state.diet === 'veg' ? 'சைவம் மட்டும் (அசைவம் கூடாது)' : 'சைவம் மற்றும் அசைவம்';
+        const prompt = `நீ ஒரு தமிழ் சமையல் நிபுணர். என்னிடம் இப்போது கையிருப்பில் உள்ள சமையல் பொருட்கள் இவை மட்டுமே:
+[${stockList}]
+
+விதிமுறைகள்:
+1. மேலே கொடுக்கப்பட்டுள்ள பொருட்களை (மற்றும் தண்ணீர், உப்பு) மட்டுமே பயன்படுத்தி இன்றைய காலை உணவு (breakfast) 3 விருப்பங்கள் மற்றும் இரவு உணவு (dinner) 3 விருப்பங்கள் உருவாக்கு. கையிருப்பில் இல்லாத காய்கறிகள், மாவு அல்லது பருப்பு வகைகளைச் சேர்க்கவே கூடாது.
+2. உணவு விருப்பம்: ${dietText}.
+3. நபர்களின் எண்ணிக்கை: ${state.servings} நபர்கள் (அதற்கேற்ப சரியான அளவுகளைத் தா).
+4. பதிலை கீழ்க்கண்ட சரியான JSON வடிவத்தில் மட்டுமே தா (வேறு எந்த விளக்கமும் வேண்டாம்):
+{
+  "breakfast": [
+    {
+      "name": "உணவுப் பெயர்",
+      "time": "20 நிமிடம்",
+      "usedIngredients": ["பொருள் 1", "பொருள் 2"],
+      "detailedIngredients": ["1 கப் பொன்னி அரிசி", "2 தக்காளி"],
+      "steps": ["படி 1", "படி 2"],
+      "side": "தொடுகறி / சட்னி"
+    }
+  ],
+  "dinner": [
+    {
+      "name": "உணவுப் பெயர்",
+      "time": "25 நிமிடம்",
+      "usedIngredients": ["பொருள் 1", "பொருள் 2"],
+      "detailedIngredients": ["அளவுடன் பொருள் 1"],
+      "steps": ["படி 1", "படி 2"],
+      "side": "தொடுகறி"
+    }
+  ]
+}`;
+
+        return callGeminiWithFallback(prompt, false);
+      }
+
+      // ==========================================
+      // 5. Main Meal Generation Controller
+      // ==========================================
+      function showBanner(text, isError = false, isLoading = false) {
+        const banner = document.getElementById('statusBanner');
+        const spinner = document.getElementById('statusSpinner');
+        const bannerText = document.getElementById('statusBannerText');
+
+        banner.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+        if (isError) {
+          banner.classList.add('bg-rose-50', 'border-rose-200', 'text-rose-900');
+        } else {
+          banner.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+        }
+
+        spinner.classList.toggle('hidden', !isLoading);
+        bannerText.textContent = text;
+      }
+
+      function hideBanner() {
+        document.getElementById('statusBanner').classList.add('hidden');
+      }
+
+      function updateModelBadge() {
+        const label = document.getElementById('activeModelLabel');
+        if (!label) return;
+        if (state.activeModelName) {
+          label.textContent = `மாடல்: ${state.activeModelName}`;
+        } else if (state.discoveredModels.length > 0) {
+          label.textContent = `மாடல்கள் தயார் (${state.discoveredModels.length})`;
+        } else {
+          label.textContent = 'மாடல்: தானியங்கி தேர்வு';
+        }
+      }
+
+      async function triggerMealGeneration() {
+        if (state.stock.length === 0) {
+          state.meals = { breakfast: [], dinner: [] };
+          saveState();
+          renderMeals();
+          showBanner('முதலில் பக்கப்பட்டியில் உங்களிடம் உள்ள சமையல் பொருட்களைத் தேர்ந்தெடுக்கவும்.', true, false);
+          return;
+        }
+
+        if (!state.apiKey) {
+          state.apiPanelOpen = true;
+          renderApiSection();
+          if (window.innerWidth < 768) toggleSidebar(true);
+          showBanner('ரெசிபிகளை உருவாக்க இடதுபுறப் பக்கப்பட்டியில் உங்கள் Gemini API Key-ஐச் சேமிக்கவும்.', true, false);
+          return;
+        }
+
+        const btn = document.getElementById('btnGenerateMeals');
+        btn.disabled = true;
+        btn.classList.add('opacity-70');
+        showBanner('பொருத்தமான Gemini மாடலைத் தேர்ந்தெடுத்து காலை மற்றும் இரவு உணவுகளை உருவாக்குகிறது...', false, true);
+
+        const result = await generateMealsWithGemini();
+
+        btn.disabled = false;
+        btn.classList.remove('opacity-70');
+
+        if (result.ok) {
+          hideBanner();
+          state.meals = result.data;
+          saveState();
+          renderMeals();
+        } else {
+          showBanner(`உணவு பரிந்துரை உருவாக்க முடியவில்லை: ${result.error}`, true, false);
+        }
+      }
+
+      // ==========================================
+      // 6. Rendering Functions
+      // ==========================================
+      function renderAll() {
+        renderApiSection();
+        updateModelBadge();
+        renderPrefs();
+        renderPantry();
+        renderShoppingList();
+        renderActiveStockBar();
+        renderMeals();
+      }
+
+      function renderApiSection() {
+        const input = document.getElementById('inputApiKey');
+        const dot = document.getElementById('apiStatusDot');
+        const text = document.getElementById('apiStatusText');
+        const body = document.getElementById('apiPanelBody');
+        const chevron = document.getElementById('apiChevron');
+
+        input.value = state.apiKey;
+        if (state.apiKey) {
+          dot.className = 'w-2 h-2 rounded-full bg-emerald-500';
+          text.textContent = 'இணைக்கப்பட்டது';
+          text.className = 'text-[10px] font-semibold text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded';
+        } else {
+          dot.className = 'w-2 h-2 rounded-full bg-amber-500';
+          text.textContent = 'இணைக்கவில்லை';
+          text.className = 'text-[10px] font-semibold text-amber-700 bg-amber-100 px-1.5 py-0.5 rounded';
+        }
+
+        if (state.apiPanelOpen) {
+          body.classList.remove('hidden');
+          chevron.style.transform = 'rotate(180deg)';
+        } else {
+          body.classList.add('hidden');
+          chevron.style.transform = 'rotate(0deg)';
+        }
+      }
+
+      function renderPrefs() {
+        document.getElementById('selectDiet').value = state.diet;
+        document.getElementById('inputServings').value = state.servings;
+      }
+
+      function renderPantry() {
+        const container = document.getElementById('pantryCategoriesContainer');
+        const q = state.searchQuery.trim().toLowerCase();
+        const stockSet = new Set(state.stock);
+
+        const categories = { ...DEFAULT_CATEGORIES };
+        if (state.customItems.length > 0) {
+          categories['நீங்கள் சேர்த்தவை'] = state.customItems;
+        }
+
+        let html = '';
+        for (const [catName, items] of Object.entries(categories)) {
+          const filtered = q ? items.filter(i => i.toLowerCase().includes(q)) : items;
+          if (filtered.length === 0) continue;
+
+          html += `<div>
+            <div class="text-[11px] font-bold text-slate-500 mb-1.5">${catName}</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${filtered.map(item => {
+                const active = stockSet.has(item);
+                return `<button type="button" data-action="toggle-stock" data-item="${escapeHtml(item)}" class="ing-chip ${active ? 'active' : ''} text-[11px] px-2.5 py-1 rounded-full border cursor-pointer">
+                  ${active ? '✓ ' : '+ '}${escapeHtml(item)}
+                </button>`;
+              }).join('')}
+            </div>
+          </div>`;
+        }
+
+        container.innerHTML = html || `<p class="text-xs text-slate-400 text-center py-2">பொருட்கள் எதுவும் கிடைக்கவில்லை</p>`;
+      }
+
+      function renderActiveStockBar() {
+        const container = document.getElementById('activeStockChips');
+        const badge = document.getElementById('headerStockBadge');
+        badge.textContent = `${state.stock.length} பொருட்கள்`;
+
+        if (state.stock.length === 0) {
+          container.innerHTML = `<span class="text-xs text-rose-600 font-medium">கையிருப்பில் பொருட்கள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை. பக்கப்பட்டியில் உள்ள பொருட்களைத் தேர்ந்தெடுக்கவும்.</span>`;
+          return;
+        }
+
+        container.innerHTML = state.stock.map(item => `
+          <button type="button" data-action="remove-stock" data-item="${escapeHtml(item)}" title="கையிருப்பிலிருந்து நீக்க கிளிக் செய்யவும்" class="inline-flex items-center gap-1 text-[11px] font-medium bg-emerald-50 hover:bg-rose-50 text-emerald-900 hover:text-rose-700 border border-emerald-200 hover:border-rose-200 px-2 py-0.5 rounded-full transition">
+            <span>${escapeHtml(item)}</span>
+            <span class="text-[10px] opacity-70">✕</span>
+          </button>
+        `).join('');
+      }
+
+      function renderShoppingList() {
+        const container = document.getElementById('shoppingListContainer');
+        const countLabel = document.getElementById('shopCountLabel');
+        const mobileBadge = document.getElementById('mobileShopBadge');
+
+        countLabel.textContent = state.shopping.length;
+        if (state.shopping.length > 0) {
+          mobileBadge.textContent = state.shopping.length;
+          mobileBadge.classList.remove('hidden');
+        } else {
+          mobileBadge.classList.add('hidden');
+        }
+
+        if (state.shopping.length === 0) {
+          container.innerHTML = `<span class="text-[11px] text-amber-800/70">வாங்க வேண்டிய பொருட்கள் இல்லை</span>`;
+          return;
+        }
+
+        container.innerHTML = state.shopping.map(item => `
+          <div class="inline-flex items-center gap-1 bg-white border border-amber-300 text-amber-950 text-[11px] px-2 py-0.5 rounded-full">
+            <span>${escapeHtml(item)}</span>
+            <button type="button" data-action="bought-item" data-item="${escapeHtml(item)}" title="வாங்கிவிட்டேன் (கையிருப்பில் சேர்)" class="text-emerald-700 font-bold px-1 hover:bg-emerald-50 rounded">✓</button>
+            <button type="button" data-action="remove-shop" data-item="${escapeHtml(item)}" title="நீக்கு" class="text-rose-600 font-bold px-0.5 hover:bg-rose-50 rounded">✕</button>
+          </div>
+        `).join('');
+      }
+
+      function renderMeals() {
+        const bList = document.getElementById('breakfastList');
+        const dList = document.getElementById('dinnerList');
+        document.getElementById('breakfastCount').textContent = `${state.meals.breakfast.length} விருப்பங்கள்`;
+        document.getElementById('dinnerCount').textContent = `${state.meals.dinner.length} விருப்பங்கள்`;
+
+        if (state.meals.breakfast.length === 0 && state.meals.dinner.length === 0) {
+          const placeholderMsg = `<div class="p-4 text-center bg-slate-50 rounded-xl border border-dashed border-slate-300 text-xs text-slate-600">
+            உங்களிடம் உள்ள பொருட்களைத் தேர்ந்தெடுத்து, மேலே உள்ள <b>"இன்றைய உணவு பரிந்துரை உருவாக்கு"</b> பொத்தானை அழுத்தவும்.
+          </div>`;
+          bList.innerHTML = placeholderMsg;
+          dList.innerHTML = placeholderMsg;
+          return;
+        }
+
+        bList.innerHTML = state.meals.breakfast.length > 0
+          ? state.meals.breakfast.map((m, i) => buildMealCard(m, 'breakfast', i)).join('')
+          : `<div class="p-4 text-center bg-amber-50/60 rounded-xl border border-amber-200 text-xs text-amber-900">
+              காலை உணவுப் பரிந்துரைகள் இல்லை. மீண்டும் உருவாக்கவும்.
+            </div>`;
+
+        dList.innerHTML = state.meals.dinner.length > 0
+          ? state.meals.dinner.map((m, i) => buildMealCard(m, 'dinner', i)).join('')
+          : `<div class="p-4 text-center bg-indigo-50/60 rounded-xl border border-indigo-200 text-xs text-indigo-900">
+              இரவு உணவுப் பரிந்துரைகள் இல்லை. மீண்டும் உருவாக்கவும்.
+            </div>`;
+      }
+
+      function buildMealCard(meal, mealType, index) {
+        const usedBadges = (meal.usedIngredients || []).map(ing =>
+          `<span class="text-[10px] bg-emerald-50 text-emerald-800 border border-emerald-200 px-1.5 py-0.5 rounded">${escapeHtml(ing)}</span>`
+        ).join('');
+
+        return `
+          <article class="border border-slate-200 hover:border-emerald-300 rounded-xl p-3 bg-slate-50/40 transition space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="text-sm font-bold text-slate-900">${escapeHtml(meal.name)}</h4>
+                <p class="text-[11px] text-slate-500 mt-0.5">தொடுகறி: ${escapeHtml(meal.side || 'சட்னி / ஊறுகாய்')}</p>
+              </div>
+              <span class="text-[10px] font-semibold bg-white border border-slate-200 text-slate-600 px-2 py-0.5 rounded-md shrink-0">
+                ${escapeHtml(meal.time || '20 நிமிடம்')}
+              </span>
+            </div>
+
+            <div class="flex flex-wrap gap-1">
+              ${usedBadges}
+            </div>
+
+            <div class="pt-1 flex justify-end">
+              <button type="button" data-action="view-recipe" data-meal-type="${mealType}" data-index="${index}" class="w-full sm:w-auto px-3.5 py-1.5 bg-emerald-700 hover:bg-emerald-800 active:scale-95 text-white text-xs font-semibold rounded-lg transition">
+                செய்முறை பார்க்க
+              </button>
+            </div>
+          </article>
+        `;
+      }
+
+      // ==========================================
+      // 7. Modal Handling
+      // ==========================================
+      function openRecipeModal(mealType, index) {
+        const meal = state.meals[mealType]?.[index];
+        if (!meal) return;
+
+        document.getElementById('modalMealTag').textContent = mealType === 'breakfast' ? 'காலை உணவு' : 'இரவு உணவு';
+        document.getElementById('modalRecipeTitle').textContent = meal.name;
+        document.getElementById('modalTime').textContent = meal.time || '20 நிமிடம்';
+        document.getElementById('modalServings').textContent = `${state.servings} நபர்களுக்கு`;
+
+        const ingList = meal.detailedIngredients || meal.usedIngredients || [];
+        document.getElementById('modalIngredients').innerHTML = ingList.map(i => `<li>${escapeHtml(i)}</li>`).join('');
+
+        const stepsList = meal.steps || ['தேவையான பொருட்களைத் தயார் செய்து சமைக்கவும்.'];
+        document.getElementById('modalSteps').innerHTML = stepsList.map(s => `<li>${escapeHtml(s)}</li>`).join('');
+
+        document.getElementById('modalSideDish').textContent = meal.side || 'தேங்காய் சட்னி';
+        document.getElementById('recipeModal_m2_2').classList.remove('hidden');
+      }
+
+      function closeRecipeModal() {
+        document.getElementById('recipeModal_m2_2').classList.add('hidden');
+      }
+
+      // ==========================================
+      // 8. Sidebar & Navigation Controls
+      // ==========================================
+      function toggleSidebar(forceState) {
+        const sidebar = document.getElementById('appSidebar');
+        const backdrop = document.getElementById('sidebarBackdrop');
+        const isMobile = window.innerWidth < 768;
+
+        if (isMobile) {
+          const shouldOpen = typeof forceState === 'boolean' ? forceState : !sidebar.classList.contains('mobile-open');
+          sidebar.classList.toggle('mobile-open', shouldOpen);
+          backdrop.classList.toggle('active', shouldOpen);
+        } else {
+          const shouldCollapse = typeof forceState === 'boolean' ? !forceState : !sidebar.classList.contains('collapsed');
+          sidebar.classList.toggle('collapsed', shouldCollapse);
+        }
+      }
+
+      function setMobileNavActive(activeId) {
+        ['navTodayMeals', 'navPantry', 'navShopping'].forEach(id => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          if (id === activeId) {
+            el.classList.remove('text-slate-600', 'font-medium');
+            el.classList.add('text-emerald-700', 'font-bold');
+          } else {
+            el.classList.remove('text-emerald-700', 'font-bold');
+            el.classList.add('text-slate-600', 'font-medium');
+          }
+        });
+      }
+
+      // ==========================================
+      // 9. Event Bindings
+      // ==========================================
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function toggleStockItem(item) {
+        const idx = state.stock.indexOf(item);
+        if (idx > -1) {
+          state.stock.splice(idx, 1);
+        } else {
+          state.stock.push(item);
+        }
+        saveState();
+        renderPantry();
+        renderActiveStockBar();
+      }
+
+      function bindEvents() {
+        // Top Sidebar Toggle
+        document.getElementById('btnSidebarToggle').addEventListener('click', () => toggleSidebar());
+        document.getElementById('sidebarBackdrop').addEventListener('click', () => {
+          toggleSidebar(false);
+          setMobileNavActive('navTodayMeals');
+        });
+
+        // Mobile Bottom Nav
+        document.getElementById('navTodayMeals').addEventListener('click', () => {
+          toggleSidebar(false);
+          setMobileNavActive('navTodayMeals');
+          document.getElementById('mainContentArea').scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.getElementById('navPantry').addEventListener('click', () => {
+          toggleSidebar(true);
+          setMobileNavActive('navPantry');
+          setTimeout(() => {
+            document.getElementById('sidebarPantrySection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 120);
+        });
+
+        document.getElementById('navShopping').addEventListener('click', () => {
+          toggleSidebar(true);
+          setMobileNavActive('navShopping');
+          setTimeout(() => {
+            document.getElementById('sidebarShoppingSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 120);
+        });
+
+        // API Accordion & Save/Clear
+        document.getElementById('btnToggleApi').addEventListener('click', () => {
+          state.apiPanelOpen = !state.apiPanelOpen;
+          renderApiSection();
+        });
+
+        document.getElementById('btnSaveApi').addEventListener('click', async () => {
+          const val = document.getElementById('inputApiKey').value.trim();
+          state.apiKey = val;
+          state.discoveredModels = [];
+          state.activeModelName = '';
+          localStorage.setItem(STORAGE_KEYS.API_KEY, val);
+          if (val) {
+            state.apiPanelOpen = false;
+            hideBanner();
+            await discoverAvailableModels(val, true);
+            updateModelBadge();
+          }
+          renderApiSection();
+        });
+
+        document.getElementById('btnClearApi').addEventListener('click', () => {
+          state.apiKey = '';
+          state.discoveredModels = [];
+          state.activeModelName = '';
+          localStorage.removeItem(STORAGE_KEYS.API_KEY);
+          localStorage.removeItem(STORAGE_KEYS.DISCOVERED_MODELS);
+          state.apiPanelOpen = true;
+          updateModelBadge();
+          renderApiSection();
+        });
+
+        // Preferences
+        document.getElementById('selectDiet').addEventListener('change', (e) => {
+          state.diet = e.target.value;
+          saveState();
+        });
+
+        document.getElementById('inputServings').addEventListener('change', (e) => {
+          state.servings = Math.max(1, Math.min(20, Number(e.target.value) || 3));
+          e.target.value = state.servings;
+          saveState();
+        });
+
+        // Pantry Actions
+        document.getElementById('btnSelectBasics').addEventListener('click', () => {
+          state.stock = [...new Set([...state.stock, ...BASIC_ITEMS])];
+          saveState();
+          renderPantry();
+          renderActiveStockBar();
+        });
+
+        document.getElementById('btnClearAllStock').addEventListener('click', () => {
+          state.stock = [];
+          saveState();
+          renderPantry();
+          renderActiveStockBar();
+        });
+
+        document.getElementById('btnAddIngredient').addEventListener('click', () => {
+          const input = document.getElementById('inputNewIngredient');
+          const val = input.value.trim();
+          if (!val) return;
+          if (!state.customItems.includes(val)) state.customItems.push(val);
+          if (!state.stock.includes(val)) state.stock.push(val);
+          input.value = '';
+          saveState();
+          renderPantry();
+          renderActiveStockBar();
+        });
+
+        document.getElementById('inputNewIngredient').addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') document.getElementById('btnAddIngredient').click();
+        });
+
+        document.getElementById('inputSearchPantry').addEventListener('input', (e) => {
+          state.searchQuery = e.target.value;
+          renderPantry();
+        });
+
+        // Shopping List Actions
+        document.getElementById('btnAddShopItem').addEventListener('click', () => {
+          const input = document.getElementById('inputNewShopItem');
+          const val = input.value.trim();
+          if (!val) return;
+          if (!state.shopping.includes(val)) state.shopping.push(val);
+          input.value = '';
+          saveState();
+          renderShoppingList();
+        });
+
+        document.getElementById('inputNewShopItem').addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') document.getElementById('btnAddShopItem').click();
+        });
+
+        document.getElementById('btnClearShopping').addEventListener('click', () => {
+          state.shopping = [];
+          saveState();
+          renderShoppingList();
+        });
+
+        // Generate Meals Button (Strictly AI Driven with Dynamic Discovery & Fallback)
+        document.getElementById('btnGenerateMeals').addEventListener('click', () => {
+          triggerMealGeneration();
+        });
+
+        // Modal Close
+        document.getElementById('btnCloseModal').addEventListener('click', closeRecipeModal);
+        document.getElementById('btnCloseModalBottom').addEventListener('click', closeRecipeModal);
+        document.getElementById('recipeModal_m2_2').addEventListener('click', (e) => {
+          if (e.target.id === 'recipeModal_m2_2') closeRecipeModal();
+        });
+
+        // Event Delegation for Dynamic Buttons
+        document.body.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-action]');
+          if (!btn) return;
+
+          const action = btn.getAttribute('data-action');
+          const item = btn.getAttribute('data-item');
+
+          if (action === 'toggle-stock' || action === 'remove-stock') {
+            toggleStockItem(item);
+          } else if (action === 'bought-item') {
+            state.shopping = state.shopping.filter(i => i !== item);
+            if (!state.stock.includes(item)) state.stock.push(item);
+            saveState();
+            renderShoppingList();
+            renderPantry();
+            renderActiveStockBar();
+          } else if (action === 'remove-shop') {
+            state.shopping = state.shopping.filter(i => i !== item);
+            saveState();
+            renderShoppingList();
+          } else if (action === 'view-recipe') {
+            const mealType = btn.getAttribute('data-meal-type');
+            const index = Number(btn.getAttribute('data-index'));
+            openRecipeModal(mealType, index);
+          }
+        });
+      }
+
+      // ==========================================
+      // 10. Initialize App
+      // ==========================================
+      document.addEventListener('DOMContentLoaded', () => {
+        initPWA();
+        loadState();
+        bindEvents();
+        renderAll();
+      });
+    })();
+  
+if(typeof initPWA!=="undefined"){window.__dsm_2_initPWA=initPWA;if(typeof window.initPWA==="undefined")window.initPWA=initPWA;}
+if(typeof loadState!=="undefined"){window.__dsm_2_loadState=loadState;if(typeof window.loadState==="undefined")window.loadState=loadState;}
+if(typeof saveState!=="undefined"){window.__dsm_2_saveState=saveState;if(typeof window.saveState==="undefined")window.saveState=saveState;}
+if(typeof rankModelName!=="undefined"){window.__dsm_2_rankModelName=rankModelName;if(typeof window.rankModelName==="undefined")window.rankModelName=rankModelName;}
+if(typeof isTextGenerationModel!=="undefined"){window.__dsm_2_isTextGenerationModel=isTextGenerationModel;if(typeof window.isTextGenerationModel==="undefined")window.isTextGenerationModel=isTextGenerationModel;}
+if(typeof discoverAvailableModels!=="undefined"){window.__dsm_2_discoverAvailableModels=discoverAvailableModels;if(typeof window.discoverAvailableModels==="undefined")window.discoverAvailableModels=discoverAvailableModels;}
+if(typeof callGeminiWithFallback!=="undefined"){window.__dsm_2_callGeminiWithFallback=callGeminiWithFallback;if(typeof window.callGeminiWithFallback==="undefined")window.callGeminiWithFallback=callGeminiWithFallback;}
+if(typeof generateMealsWithGemini!=="undefined"){window.__dsm_2_generateMealsWithGemini=generateMealsWithGemini;if(typeof window.generateMealsWithGemini==="undefined")window.generateMealsWithGemini=generateMealsWithGemini;}
+if(typeof showBanner!=="undefined"){window.__dsm_2_showBanner=showBanner;if(typeof window.showBanner==="undefined")window.showBanner=showBanner;}
+if(typeof hideBanner!=="undefined"){window.__dsm_2_hideBanner=hideBanner;if(typeof window.hideBanner==="undefined")window.hideBanner=hideBanner;}
+if(typeof updateModelBadge!=="undefined"){window.__dsm_2_updateModelBadge=updateModelBadge;if(typeof window.updateModelBadge==="undefined")window.updateModelBadge=updateModelBadge;}
+if(typeof triggerMealGeneration!=="undefined"){window.__dsm_2_triggerMealGeneration=triggerMealGeneration;if(typeof window.triggerMealGeneration==="undefined")window.triggerMealGeneration=triggerMealGeneration;}
+if(typeof renderAll!=="undefined"){window.__dsm_2_renderAll=renderAll;if(typeof window.renderAll==="undefined")window.renderAll=renderAll;}
+if(typeof renderApiSection!=="undefined"){window.__dsm_2_renderApiSection=renderApiSection;if(typeof window.renderApiSection==="undefined")window.renderApiSection=renderApiSection;}
+if(typeof renderPrefs!=="undefined"){window.__dsm_2_renderPrefs=renderPrefs;if(typeof window.renderPrefs==="undefined")window.renderPrefs=renderPrefs;}
+if(typeof renderPantry!=="undefined"){window.__dsm_2_renderPantry=renderPantry;if(typeof window.renderPantry==="undefined")window.renderPantry=renderPantry;}
+if(typeof renderActiveStockBar!=="undefined"){window.__dsm_2_renderActiveStockBar=renderActiveStockBar;if(typeof window.renderActiveStockBar==="undefined")window.renderActiveStockBar=renderActiveStockBar;}
+if(typeof renderShoppingList!=="undefined"){window.__dsm_2_renderShoppingList=renderShoppingList;if(typeof window.renderShoppingList==="undefined")window.renderShoppingList=renderShoppingList;}
+if(typeof renderMeals!=="undefined"){window.__dsm_2_renderMeals=renderMeals;if(typeof window.renderMeals==="undefined")window.renderMeals=renderMeals;}
+if(typeof buildMealCard!=="undefined"){window.__dsm_2_buildMealCard=buildMealCard;if(typeof window.buildMealCard==="undefined")window.buildMealCard=buildMealCard;}
+if(typeof openRecipeModal!=="undefined"){window.__dsm_2_openRecipeModal=openRecipeModal;if(typeof window.openRecipeModal==="undefined")window.openRecipeModal=openRecipeModal;}
+if(typeof closeRecipeModal!=="undefined"){window.__dsm_2_closeRecipeModal=closeRecipeModal;if(typeof window.closeRecipeModal==="undefined")window.closeRecipeModal=closeRecipeModal;}
+if(typeof toggleSidebar!=="undefined"){window.__dsm_2_toggleSidebar=toggleSidebar;if(typeof window.toggleSidebar==="undefined")window.toggleSidebar=toggleSidebar;}
+if(typeof setMobileNavActive!=="undefined"){window.__dsm_2_setMobileNavActive=setMobileNavActive;if(typeof window.setMobileNavActive==="undefined")window.setMobileNavActive=setMobileNavActive;}
+if(typeof escapeHtml!=="undefined"){window.__dsm_2_escapeHtml=escapeHtml;if(typeof window.escapeHtml==="undefined")window.escapeHtml=escapeHtml;}
+if(typeof toggleStockItem!=="undefined"){window.__dsm_2_toggleStockItem=toggleStockItem;if(typeof window.toggleStockItem==="undefined")window.toggleStockItem=toggleStockItem;}
+if(typeof bindEvents!=="undefined"){window.__dsm_2_bindEvents=bindEvents;if(typeof window.bindEvents==="undefined")window.bindEvents=bindEvents;}
+if(typeof svgIcon!=="undefined"){window.__dsm_2_svgIcon=svgIcon;if(typeof window.svgIcon==="undefined")window.svgIcon=svgIcon;}
+if(typeof svgUrl!=="undefined"){window.__dsm_2_svgUrl=svgUrl;if(typeof window.svgUrl==="undefined")window.svgUrl=svgUrl;}
+if(typeof headerLogo!=="undefined"){window.__dsm_2_headerLogo=headerLogo;if(typeof window.headerLogo==="undefined")window.headerLogo=headerLogo;}
+if(typeof canvas!=="undefined"){window.__dsm_2_canvas=canvas;if(typeof window.canvas==="undefined")window.canvas=canvas;}
+if(typeof ctx!=="undefined"){window.__dsm_2_ctx=ctx;if(typeof window.ctx==="undefined")window.ctx=ctx;}
+if(typeof img!=="undefined"){window.__dsm_2_img=img;if(typeof window.img==="undefined")window.img=img;}
+if(typeof png512!=="undefined"){window.__dsm_2_png512=png512;if(typeof window.png512==="undefined")window.png512=png512;}
+if(typeof manifest!=="undefined"){window.__dsm_2_manifest=manifest;if(typeof window.manifest==="undefined")window.manifest=manifest;}
+if(typeof manifestDataUri!=="undefined"){window.__dsm_2_manifestDataUri=manifestDataUri;if(typeof window.manifestDataUri==="undefined")window.manifestDataUri=manifestDataUri;}
+if(typeof DEFAULT_CATEGORIES!=="undefined"){window.__dsm_2_DEFAULT_CATEGORIES=DEFAULT_CATEGORIES;if(typeof window.DEFAULT_CATEGORIES==="undefined")window.DEFAULT_CATEGORIES=DEFAULT_CATEGORIES;}
+if(typeof BASIC_ITEMS!=="undefined"){window.__dsm_2_BASIC_ITEMS=BASIC_ITEMS;if(typeof window.BASIC_ITEMS==="undefined")window.BASIC_ITEMS=BASIC_ITEMS;}
+if(typeof STORAGE_KEYS!=="undefined"){window.__dsm_2_STORAGE_KEYS=STORAGE_KEYS;if(typeof window.STORAGE_KEYS==="undefined")window.STORAGE_KEYS=STORAGE_KEYS;}
+if(typeof state!=="undefined"){window.__dsm_2_state=state;if(typeof window.state==="undefined")window.state=state;}
+if(typeof savedStock!=="undefined"){window.__dsm_2_savedStock=savedStock;if(typeof window.savedStock==="undefined")window.savedStock=savedStock;}
+if(typeof savedCustom!=="undefined"){window.__dsm_2_savedCustom=savedCustom;if(typeof window.savedCustom==="undefined")window.savedCustom=savedCustom;}
+if(typeof savedShop!=="undefined"){window.__dsm_2_savedShop=savedShop;if(typeof window.savedShop==="undefined")window.savedShop=savedShop;}
+if(typeof savedModels!=="undefined"){window.__dsm_2_savedModels=savedModels;if(typeof window.savedModels==="undefined")window.savedModels=savedModels;}
+if(typeof savedPrefs!=="undefined"){window.__dsm_2_savedPrefs=savedPrefs;if(typeof window.savedPrefs==="undefined")window.savedPrefs=savedPrefs;}
+if(typeof savedMeals!=="undefined"){window.__dsm_2_savedMeals=savedMeals;if(typeof window.savedMeals==="undefined")window.savedMeals=savedMeals;}
+if(typeof FALLBACK_CANDIDATES!=="undefined"){window.__dsm_2_FALLBACK_CANDIDATES=FALLBACK_CANDIDATES;if(typeof window.FALLBACK_CANDIDATES==="undefined")window.FALLBACK_CANDIDATES=FALLBACK_CANDIDATES;}
+if(typeof lower!=="undefined"){window.__dsm_2_lower=lower;if(typeof window.lower==="undefined")window.lower=lower;}
+if(typeof score!=="undefined"){window.__dsm_2_score=score;if(typeof window.score==="undefined")window.score=score;}
+if(typeof majorMatch!=="undefined"){window.__dsm_2_majorMatch=majorMatch;if(typeof window.majorMatch==="undefined")window.majorMatch=majorMatch;}
+if(typeof minorMatch!=="undefined"){window.__dsm_2_minorMatch=minorMatch;if(typeof window.minorMatch==="undefined")window.minorMatch=minorMatch;}
+if(typeof methods!=="undefined"){window.__dsm_2_methods=methods;if(typeof window.methods==="undefined")window.methods=methods;}
+if(typeof name!=="undefined"){window.__dsm_2_name=name;if(typeof window.name==="undefined")window.name=name;}
+if(typeof excluded!=="undefined"){window.__dsm_2_excluded=excluded;if(typeof window.excluded==="undefined")window.excluded=excluded;}
+if(typeof url!=="undefined"){window.__dsm_2_url=url;if(typeof window.url==="undefined")window.url=url;}
+if(typeof res!=="undefined"){window.__dsm_2_res=res;if(typeof window.res==="undefined")window.res=res;}
+if(typeof data!=="undefined"){window.__dsm_2_data=data;if(typeof window.data==="undefined")window.data=data;}
+if(typeof list!=="undefined"){window.__dsm_2_list=list;if(typeof window.list==="undefined")window.list=list;}
+if(typeof validNames!=="undefined"){window.__dsm_2_validNames=validNames;if(typeof window.validNames==="undefined")window.validNames=validNames;}
+if(typeof merged!=="undefined"){window.__dsm_2_merged=merged;if(typeof window.merged==="undefined")window.merged=merged;}
+if(typeof candidateModels!=="undefined"){window.__dsm_2_candidateModels=candidateModels;if(typeof window.candidateModels==="undefined")window.candidateModels=candidateModels;}
+if(typeof lastError!=="undefined"){window.__dsm_2_lastError=lastError;if(typeof window.lastError==="undefined")window.lastError=lastError;}
+if(typeof errData!=="undefined"){window.__dsm_2_errData=errData;if(typeof window.errData==="undefined")window.errData=errData;}
+if(typeof rawText!=="undefined"){window.__dsm_2_rawText=rawText;if(typeof window.rawText==="undefined")window.rawText=rawText;}
+if(typeof cleaned!=="undefined"){window.__dsm_2_cleaned=cleaned;if(typeof window.cleaned==="undefined")window.cleaned=cleaned;}
+if(typeof parsed!=="undefined"){window.__dsm_2_parsed=parsed;if(typeof window.parsed==="undefined")window.parsed=parsed;}
+if(typeof stockList!=="undefined"){window.__dsm_2_stockList=stockList;if(typeof window.stockList==="undefined")window.stockList=stockList;}
+if(typeof dietText!=="undefined"){window.__dsm_2_dietText=dietText;if(typeof window.dietText==="undefined")window.dietText=dietText;}
+if(typeof prompt!=="undefined"){window.__dsm_2_prompt=prompt;if(typeof window.prompt==="undefined")window.prompt=prompt;}
+if(typeof banner!=="undefined"){window.__dsm_2_banner=banner;if(typeof window.banner==="undefined")window.banner=banner;}
+if(typeof spinner!=="undefined"){window.__dsm_2_spinner=spinner;if(typeof window.spinner==="undefined")window.spinner=spinner;}
+if(typeof bannerText!=="undefined"){window.__dsm_2_bannerText=bannerText;if(typeof window.bannerText==="undefined")window.bannerText=bannerText;}
+if(typeof label!=="undefined"){window.__dsm_2_label=label;if(typeof window.label==="undefined")window.label=label;}
+if(typeof btn!=="undefined"){window.__dsm_2_btn=btn;if(typeof window.btn==="undefined")window.btn=btn;}
+if(typeof result!=="undefined"){window.__dsm_2_result=result;if(typeof window.result==="undefined")window.result=result;}
+if(typeof input!=="undefined"){window.__dsm_2_input=input;if(typeof window.input==="undefined")window.input=input;}
+if(typeof dot!=="undefined"){window.__dsm_2_dot=dot;if(typeof window.dot==="undefined")window.dot=dot;}
+if(typeof text!=="undefined"){window.__dsm_2_text=text;if(typeof window.text==="undefined")window.text=text;}
+if(typeof body!=="undefined"){window.__dsm_2_body=body;if(typeof window.body==="undefined")window.body=body;}
+if(typeof chevron!=="undefined"){window.__dsm_2_chevron=chevron;if(typeof window.chevron==="undefined")window.chevron=chevron;}
+if(typeof container!=="undefined"){window.__dsm_2_container=container;if(typeof window.container==="undefined")window.container=container;}
+if(typeof q!=="undefined"){window.__dsm_2_q=q;if(typeof window.q==="undefined")window.q=q;}
+if(typeof stockSet!=="undefined"){window.__dsm_2_stockSet=stockSet;if(typeof window.stockSet==="undefined")window.stockSet=stockSet;}
+if(typeof categories!=="undefined"){window.__dsm_2_categories=categories;if(typeof window.categories==="undefined")window.categories=categories;}
+if(typeof html!=="undefined"){window.__dsm_2_html=html;if(typeof window.html==="undefined")window.html=html;}
+if(typeof filtered!=="undefined"){window.__dsm_2_filtered=filtered;if(typeof window.filtered==="undefined")window.filtered=filtered;}
+if(typeof active!=="undefined"){window.__dsm_2_active=active;if(typeof window.active==="undefined")window.active=active;}
+if(typeof badge!=="undefined"){window.__dsm_2_badge=badge;if(typeof window.badge==="undefined")window.badge=badge;}
+if(typeof countLabel!=="undefined"){window.__dsm_2_countLabel=countLabel;if(typeof window.countLabel==="undefined")window.countLabel=countLabel;}
+if(typeof mobileBadge!=="undefined"){window.__dsm_2_mobileBadge=mobileBadge;if(typeof window.mobileBadge==="undefined")window.mobileBadge=mobileBadge;}
+if(typeof bList!=="undefined"){window.__dsm_2_bList=bList;if(typeof window.bList==="undefined")window.bList=bList;}
+if(typeof dList!=="undefined"){window.__dsm_2_dList=dList;if(typeof window.dList==="undefined")window.dList=dList;}
+if(typeof placeholderMsg!=="undefined"){window.__dsm_2_placeholderMsg=placeholderMsg;if(typeof window.placeholderMsg==="undefined")window.placeholderMsg=placeholderMsg;}
+if(typeof usedBadges!=="undefined"){window.__dsm_2_usedBadges=usedBadges;if(typeof window.usedBadges==="undefined")window.usedBadges=usedBadges;}
+if(typeof meal!=="undefined"){window.__dsm_2_meal=meal;if(typeof window.meal==="undefined")window.meal=meal;}
+if(typeof ingList!=="undefined"){window.__dsm_2_ingList=ingList;if(typeof window.ingList==="undefined")window.ingList=ingList;}
+if(typeof stepsList!=="undefined"){window.__dsm_2_stepsList=stepsList;if(typeof window.stepsList==="undefined")window.stepsList=stepsList;}
+if(typeof sidebar!=="undefined"){window.__dsm_2_sidebar=sidebar;if(typeof window.sidebar==="undefined")window.sidebar=sidebar;}
+if(typeof backdrop!=="undefined"){window.__dsm_2_backdrop=backdrop;if(typeof window.backdrop==="undefined")window.backdrop=backdrop;}
+if(typeof isMobile!=="undefined"){window.__dsm_2_isMobile=isMobile;if(typeof window.isMobile==="undefined")window.isMobile=isMobile;}
+if(typeof shouldOpen!=="undefined"){window.__dsm_2_shouldOpen=shouldOpen;if(typeof window.shouldOpen==="undefined")window.shouldOpen=shouldOpen;}
+if(typeof shouldCollapse!=="undefined"){window.__dsm_2_shouldCollapse=shouldCollapse;if(typeof window.shouldCollapse==="undefined")window.shouldCollapse=shouldCollapse;}
+if(typeof el!=="undefined"){window.__dsm_2_el=el;if(typeof window.el==="undefined")window.el=el;}
+if(typeof idx!=="undefined"){window.__dsm_2_idx=idx;if(typeof window.idx==="undefined")window.idx=idx;}
+if(typeof val!=="undefined"){window.__dsm_2_val=val;if(typeof window.val==="undefined")window.val=val;}
+if(typeof action!=="undefined"){window.__dsm_2_action=action;if(typeof window.action==="undefined")window.action=action;}
+if(typeof item!=="undefined"){window.__dsm_2_item=item;if(typeof window.item==="undefined")window.item=item;}
+if(typeof mealType!=="undefined"){window.__dsm_2_mealType=mealType;if(typeof window.mealType==="undefined")window.mealType=mealType;}
+if(typeof index!=="undefined"){window.__dsm_2_index=index;if(typeof window.index==="undefined")window.index=index;}
+if(typeof window.onload==="function"&&window.onload!==__dsmPrevOnload){var __dsmFn=window.onload;window.onload=__dsmPrevOnload;window.addEventListener("load",__dsmFn);}
+}catch(e){console.warn("Module 2 script error:",e);}
+})();
+
 </script>
 </body>
 </html>
