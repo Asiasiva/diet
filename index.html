@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>30 நாள்</title>
+<title>30 நாள் கர்ப்பகால உணவு அட்டவணை</title>
 <link rel="manifest" id="dynamicManifest">
 <link rel="apple-touch-icon" id="appleIcon">
 <link id="dynamic-manifest" rel="manifest">
@@ -376,7 +376,7 @@ border-radius:11px;padding:11px 13px;font-size:12.5px;color:#1b4d38
 <div class="container">
 
 <div class="notice">
-<div class="notice-">⚠️</div>
+<div class="notice-icon">⚠️</div>
 <div>
 <b>முக்கிய குறிப்பு:</b>
 ராகவி உணவருந்து வில்லையென்றால் மட்டும் உடல் எடை குறையாது, மாறாக சத்துள்ள உணவை எடுத்து விட்டு தினமும் காட்டுக்கு போய் வேலை செய்ய வேண்டும்.
@@ -843,7 +843,7 @@ set:function(t,prop,val){t[prop]=val;return true;},
 has:function(t,prop){return prop in t;}
 });
 
-function createPng(size) {
+function createPngIcon(size) {
   const canvas = document.createElement("canvas");
   canvas.width = size;
   canvas.height = size;
@@ -869,12 +869,12 @@ function createPng(size) {
   return canvas.toDataURL("image/png");
 }
 
-const 192 = createPngIcon(192);
+const icon192 = createPngIcon(192);
 const icon512 = createPngIcon(512);
 document.getElementById("appleIcon").href = icon192;
 
 const manifestObj = {
-  name: "30 நாள்",
+  name: "30 நாள் கர்ப்பகால உணவு அட்டவணை",
   short_name: "கர்ப்பகால உணவு",
   start_url: "./",
   scope: "./",
